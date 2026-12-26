@@ -1,6 +1,6 @@
 # alireza0.github.io
 
-Documentation of the [x-ui](https://github.com/alireza0/x-ui) and [s-ui](https://github.com/alireza0/s-ui) panels, in English and Persian: <https://alireza0.github.io/>
+Documentation of the [x-ui](https://github.com/alireza0/x-ui) and [s-ui](https://github.com/alireza0/s-ui) panels, in English and Persian: <https://docs.alireza0.dev/>
 
 Built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/).
 

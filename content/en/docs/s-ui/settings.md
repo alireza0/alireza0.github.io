@@ -5,7 +5,7 @@ description: s-ui panel settings
 
 # Settings
 
-After you change the address, port, path or certificate, the panel restarts. Write down the new address and open the port in the firewall first.
+A new address, port, path or certificate takes effect after a restart: save, then press **Restart App**. Write down the new address and open the port in the firewall first.
 
 ## Interface
 
