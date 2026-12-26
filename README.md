@@ -6,6 +6,8 @@ Built with [MkDocs](https://www.mkdocs.org/) and [Material for MkDocs](https://s
 
 ## Preview on your computer
 
+You need Python 3.11.5 or newer.
+
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
