@@ -1,4 +1,8 @@
-{#- The main site, next to the repository link #}
+{#- Donate and the main site, next to the repository link #}
+{% set donate = {"fa": "حمایت مالی", "zh": "捐赠", "ru": "Поддержать проект"}.get(config.theme.language, "Donate") %}
+<a href="https://donate.alireza0.dev" title="{{ donate }}" aria-label="{{ donate }}" class="md-header__button md-icon">
+  {% include ".icons/fontawesome/solid/heart.svg" %}
+</a>
 <a href="https://alireza0.dev" title="alireza0.dev" aria-label="alireza0.dev" class="md-header__button md-icon">
   {% include ".icons/fontawesome/solid/globe.svg" %}
 </a>
