@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/s-ui/api/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/s-ui/api/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/s-ui/api/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/s-ui/api/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1955,7 +1971,7 @@
 <tbody>
 <tr>
 <td><code>clients</code> و <code>inbounds</code></td>
-<td>همه، یا یکی با <code>?id=7</code></td>
+<td>همه، یا یکی با <code>?id=7</code>. فهرست همهٔ کاربران <code>config</code> و <code>links</code> ندارد</td>
 </tr>
 <tr>
 <td><code>outbounds</code>، <code>endpoints</code>، <code>services</code>، <code>tls</code></td>
@@ -1979,7 +1995,7 @@
 </tr>
 <tr>
 <td><code>stats?resource=user&amp;tag=ali&amp;limit=100</code></td>
-<td>تاریخچهٔ ترافیک</td>
+<td>تاریخچهٔ ترافیک در <code>limit</code> ساعت گذشته</td>
 </tr>
 <tr>
 <td><code>status?r=cpu,mem,net,sys,sbd</code></td>
@@ -2023,7 +2039,7 @@
 </tr>
 <tr>
 <td><code>action</code></td>
-<td><code>new</code>، <code>edit</code> یا <code>del</code>. برای <code>settings</code>: <code>set</code></td>
+<td><code>new</code>، <code>edit</code> یا <code>del</code>. برای <code>clients</code> همچنین <code>addbulk</code>، <code>editbulk</code> و <code>delbulk</code>؛ برای <code>rules</code> و <code>dnsrules</code> همچنین <code>addbulk</code>، <code>replace</code> و <code>sort</code>. برای <code>settings</code>: <code>set</code></td>
 </tr>
 <tr>
 <td><code>data</code></td>
@@ -2036,10 +2052,10 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-s<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span>-H<span class="w"> </span><span class="s2">"Token: </span><span class="nv">$TOKEN</span><span class="s2">"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$SUI</span><span class="s2">/save"</span><span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'object=clients'</span><span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'action=new'</span><span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'data={"enable":true,"name":"ali-7f3k","inbounds":[1,2],"volume":53687091200,"expiry":0,"config":{"vless":{"name":"ali-7f3k","uuid":"b831381d-6324-4d53-ad4f-8cda48b30811","flow":"xtls-rprx-vision"}}}'</span>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="w">  </span>--data-urlencode<span class="w"> </span><span class="s1">'data={"enable":true,"name":"ali-7f3k","inbounds":[1,2],"links":[],"volume":53687091200,"expiry":0,"config":{"vless":{"name":"ali-7f3k","uuid":"b831381d-6324-4d53-ad4f-8cda48b30811","flow":"xtls-rprx-vision"}}}'</span>
 </code></pre></div>
-<p><code>config</code> برای هر پروتکلی که کاربر استفاده می‌کند یک بخش لازم دارد.</p>
-<p>برای ویرایش، اول شیء را بخوانید، تغییر دهید و <strong>کل آن</strong> را با <code>action=edit</code> بفرستید.</p>
+<p><code>links</code> حتی وقتی خالی است لازم است. <code>config</code> برای هر پروتکلی که کاربر استفاده می‌کند یک بخش لازم دارد.</p>
+<p>برای ویرایش، اول شیء را بخوانید (کاربر را با <code>?id=7</code>)، تغییر دهید و <strong>کل آن</strong> را با <code>action=edit</code> بفرستید.</p>
 <h3 id="حذف">حذف<a class="headerlink" href="#حذف" title="Permanent link">&para;</a></h3>
 <p>شکل <code>data</code> به نوع شیء بستگی دارد:</p>
 <table>
@@ -2127,6 +2143,16 @@
 <td><code>linkConvert</code></td>
 <td><code>link=vless://…</code></td>
 <td>تبدیل لینک به خروجی</td>
+</tr>
+<tr>
+<td><code>subConvert</code></td>
+<td><code>link=https://…</code></td>
+<td>خواندن خروجی‌های یک لینک سابسکریپشن</td>
+</tr>
+<tr>
+<td><code>delChanges</code></td>
+<td>–</td>
+<td>پاک کردن کل لاگ تغییرات</td>
 </tr>
 <tr>
 <td><code>importdb</code></td>

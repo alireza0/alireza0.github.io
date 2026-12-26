@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/x-ui/api/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/x-ui/api/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/x-ui/api/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/x-ui/api/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1806,7 +1822,7 @@
 
 
 <h1 id="api">API<a class="headerlink" href="#api" title="Permanent link">&para;</a></h1>
-<p>هر کاری که در پنل می‌کنید با API هم ممکن است. مرجع کامل نسخهٔ شما در صفحهٔ <strong>مستندات API</strong> پنل است. همان مرجع به‌صورت فایل OpenAPI در <code>xui/API/openapi.json</code> هم هست.</p>
+<p>ورودی‌ها، کاربران، خروجی‌ها، قوانین مسیریابی و کارهای سرور از راه API هم در دسترس‌اند. تنظیمات پنل و الگوی Xray جزو آن نیستند. مرجع کامل نسخهٔ شما در صفحهٔ <strong>مستندات API</strong> پنل است. همان مرجع به‌صورت فایل OpenAPI در <code>xui/API/openapi.json</code> هم هست.</p>
 <h2 id="ورود">ورود<a class="headerlink" href="#ورود" title="Permanent link">&para;</a></h2>
 <p>API از نشست ورود استفاده می‌کند. در این نمونه‌ها آدرس پنل <code>https://example.com:20530/abc123/</code> است.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nv">BASE</span><span class="o">=</span><span class="s1">'https://example.com:20530/abc123'</span>
@@ -1919,7 +1935,7 @@
 </tr>
 </tbody>
 </table>
-<p><code>:clientId</code> به پروتکل بستگی دارد: در VLESS و VMess شناسهٔ UUID، در Trojan رمز و در Shadowsocks ایمیل.</p>
+<p><code>:clientId</code> به پروتکل بستگی دارد: در VLESS و VMess شناسهٔ UUID، در Trojan رمز، در Hysteria رمز احراز و در Shadowsocks، WireGuard و MASQUE ایمیل.</p>
 <h2 id="افزودن-کاربر">افزودن کاربر<a class="headerlink" href="#افزودن-کاربر" title="Permanent link">&para;</a></h2>
 <p><code>settings</code> یک <strong>رشتهٔ</strong> JSON است، نه شیء. زمان به میلی‌ثانیه و ترافیک به بایت است. این نمونه کاربری با ۵۰ گیگابایت به ورودی <code>1</code> اضافه می‌کند:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-b<span class="w"> </span>cookies.txt<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span><span class="s2">"</span><span class="nv">$BASE</span><span class="s2">/xui/API/inbounds/addClient"</span><span class="w"> </span><span class="se">\</span>

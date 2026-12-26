@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/s-ui/install/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/s-ui/install/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/s-ui/install/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/s-ui/install/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/s-ui/install/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/s-ui/install/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1909,21 +1925,17 @@
 </tr>
 <tr>
 <td>Windows</td>
-<td>amd64, arm64, 386</td>
-</tr>
-<tr>
-<td>macOS</td>
-<td>amd64, arm64 (experimental)</td>
+<td>amd64, arm64</td>
 </tr>
 </tbody>
 </table>
 <h2 id="linux">Linux<a class="headerlink" href="#linux" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
 <p>For another installer language, set <code>SUI_LANG</code> to <code>en</code>, <code>fa</code>, <code>ru</code>, <code>vi</code>, <code>zhcn</code> or <code>zhtw</code>:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nv">SUI_LANG</span><span class="o">=</span>fa<span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nv">SUI_LANG</span><span class="o">=</span>fa<span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
-<p>The script asks whether you want to change the settings. If you answer no on a new server, it makes a random username and password. To see the login and the address again:</p>
+<p>The script asks whether you want to change the settings. If you answer no on a new server, it makes a random username and password. If you answer yes but do not change the admin login, a new server keeps <code>admin</code> / <code>admin</code>: change it at once. The password is stored hashed, so write it down. To see the username and the address again:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>/usr/local/s-ui/sui<span class="w"> </span>admin<span class="w"> </span>-show
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>/usr/local/s-ui/sui<span class="w"> </span>uri
 </code></pre></div>
@@ -1954,9 +1966,9 @@
 <p>Without a certificate, everyone on the way can read the panel's traffic. <a href="../../security/https/">Set up HTTPS or an SSH tunnel</a> before you type the password.</p>
 </div>
 <h2 id="alpine">Alpine<a class="headerlink" href="#alpine" title="Permanent link">&para;</a></h2>
-<p>Alpine has no <code>bash</code>, so install it first. The script sets up an OpenRC service.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>apk<span class="w"> </span>add<span class="w"> </span>bash
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<p>Alpine has no <code>bash</code> or <code>curl</code>, so install them first. The script sets up an OpenRC service.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>apk<span class="w"> </span>add<span class="w"> </span>bash<span class="w"> </span>curl
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>rc-service<span class="w"> </span>s-ui<span class="w"> </span>status
 </code></pre></div>
 <h2 id="docker">Docker<a class="headerlink" href="#docker" title="Permanent link">&para;</a></h2>
@@ -2011,7 +2023,7 @@
 </ul>
 </div>
 <h2 id="install-a-specific-version">Install a specific version<a class="headerlink" href="#install-a-specific-version" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span>v1.5.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/<span class="nv">$VERSION</span>/install.sh<span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span>v1.7.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/<span class="nv">$VERSION</span>/install.sh<span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
 </code></pre></div>
 <h2 id="files">Files<a class="headerlink" href="#files" title="Permanent link">&para;</a></h2>
 <table>
@@ -2037,6 +2049,10 @@
 <tr>
 <td><code>/root/cert/</code>, <code>/root/cert-CF/</code></td>
 <td>Certificates made by the script</td>
+</tr>
+<tr>
+<td><code>/etc/sing-box/self.crt</code>, <code>self.key</code></td>
+<td>Self-signed certificate made by the script</td>
 </tr>
 </tbody>
 </table>

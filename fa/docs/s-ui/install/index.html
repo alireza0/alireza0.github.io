@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/s-ui/install/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/s-ui/install/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/s-ui/install/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/s-ui/install/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1909,21 +1925,17 @@
 </tr>
 <tr>
 <td>ویندوز</td>
-<td>amd64، arm64، 386</td>
-</tr>
-<tr>
-<td>مک</td>
-<td>amd64، arm64 (آزمایشی)</td>
+<td>amd64، arm64</td>
 </tr>
 </tbody>
 </table>
 <h2 id="لینوکس">لینوکس<a class="headerlink" href="#لینوکس" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
 <p>برای تغییر زبان نصب، متغیر <code>SUI_LANG</code> را یکی از <code>en</code>، <code>fa</code>، <code>ru</code>، <code>vi</code>، <code>zhcn</code> یا <code>zhtw</code> بگذارید:</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nv">SUI_LANG</span><span class="o">=</span>fa<span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nv">SUI_LANG</span><span class="o">=</span>fa<span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
-<p>اسکریپت می‌پرسد که آیا می‌خواهید تنظیمات را تغییر دهید. اگر روی سرور تازه جواب منفی بدهید، نام کاربری و رمز تصادفی می‌سازد. برای دیدن دوبارهٔ اطلاعات ورود و آدرس:</p>
+<p>اسکریپت می‌پرسد که آیا می‌خواهید تنظیمات را تغییر دهید. اگر روی سرور تازه جواب منفی بدهید، نام کاربری و رمز تصادفی می‌سازد. اگر جواب مثبت بدهید ولی اطلاعات ورود مدیر را عوض نکنید، روی سرور تازه همان <code>admin</code> / <code>admin</code> می‌ماند؛ فوراً عوضش کنید. رمز به‌صورت هش ذخیره می‌شود، پس آن را یادداشت کنید. برای دیدن دوبارهٔ نام کاربری و آدرس:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>/usr/local/s-ui/sui<span class="w"> </span>admin<span class="w"> </span>-show
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>/usr/local/s-ui/sui<span class="w"> </span>uri
 </code></pre></div>
@@ -1954,9 +1966,9 @@
 <p>بدون گواهی، هر کسی در میان راه می‌تواند ترافیک پنل را بخواند. پیش از وارد کردن رمز، <a href="../../security/https/">HTTPS یا تانل SSH</a> را راه بیندازید.</p>
 </div>
 <h2 id="آلپاین">آلپاین<a class="headerlink" href="#آلپاین" title="Permanent link">&para;</a></h2>
-<p>آلپاین <code>bash</code> ندارد، پس اول آن را نصب کنید. اسکریپت سرویس OpenRC می‌سازد.</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>apk<span class="w"> </span>add<span class="w"> </span>bash
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh<span class="o">)</span>
+<p>آلپاین <code>bash</code> و <code>curl</code> ندارد، پس اول آن‌ها را نصب کنید. اسکریپت سرویس OpenRC می‌سازد.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>apk<span class="w"> </span>add<span class="w"> </span>bash<span class="w"> </span>curl
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh<span class="o">)</span>
 <a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>rc-service<span class="w"> </span>s-ui<span class="w"> </span>status
 </code></pre></div>
 <h2 id="داکر">داکر<a class="headerlink" href="#داکر" title="Permanent link">&para;</a></h2>
@@ -2011,7 +2023,7 @@
 </ul>
 </div>
 <h2 id="نصب-یک-نسخه-مشخص">نصب یک نسخهٔ مشخص<a class="headerlink" href="#نصب-یک-نسخه-مشخص" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span>v1.5.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/<span class="nv">$VERSION</span>/install.sh<span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span>v1.7.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/s-ui/<span class="nv">$VERSION</span>/install.sh<span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
 </code></pre></div>
 <h2 id="فایلها">فایل‌ها<a class="headerlink" href="#فایلها" title="Permanent link">&para;</a></h2>
 <table>
@@ -2037,6 +2049,10 @@
 <tr>
 <td><code>/root/cert/</code> و <code>/root/cert-CF/</code></td>
 <td>گواهی‌هایی که اسکریپت گرفته است</td>
+</tr>
+<tr>
+<td><code>/etc/sing-box/self.crt</code> و <code>self.key</code></td>
+<td>گواهی خودامضایی که اسکریپت ساخته است</td>
 </tr>
 </tbody>
 </table>

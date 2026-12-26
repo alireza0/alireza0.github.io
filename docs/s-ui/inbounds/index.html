@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/s-ui/inbounds/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/s-ui/inbounds/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/s-ui/inbounds/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/s-ui/inbounds/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/s-ui/inbounds/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/s-ui/inbounds/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1947,7 +1963,7 @@
 <li>Under <strong>Use Path</strong>, enter the certificate's paths, for example <code>/root/cert/example.com/fullchain.pem</code> and <code>privkey.pem</code>.</li>
 <li>Save.</li>
 </ol>
-<p>If the panel should get the certificate itself, use the <strong>ACME</strong> options. Ports <code>80</code> or <code>443</code> must be free for that, or you can use the DNS challenge.</p>
+<p>If the server should get the certificate itself, add an ACME <strong>Certificate Provider</strong> on the <strong>TLS Settings</strong> page and select it in the TLS object. Ports <code>80</code> or <code>443</code> must be free for that, or you can use the DNS challenge.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
 <p>Do not turn on <strong>Allow Insecure</strong> on the client's side for a public server. Anyone on the way can then pretend to be your server.</p>

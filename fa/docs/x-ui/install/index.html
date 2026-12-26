@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/x-ui/install/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/x-ui/install/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/x-ui/install/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/x-ui/install/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1894,11 +1910,11 @@
 
 
 <h1 id="نصب-x-ui">نصب x-ui<a class="headerlink" href="#نصب-x-ui" title="Permanent link">&para;</a></h1>
-<p>یک سرور لینوکس با دسترسی root لازم دارید. معماری‌های amd64، arm64، armv7 و 386 پشتیبانی می‌شوند. اول <a href="../../general/server/">سرور را آماده کنید</a>.</p>
+<p>یک سرور لینوکس با دسترسی root لازم دارید. معماری‌های amd64، arm64، armv7، armv6، armv5، 386 و s390x پشتیبانی می‌شوند. اول <a href="../../general/server/">سرور را آماده کنید</a>.</p>
 <h2 id="نصب-سریع">نصب سریع<a class="headerlink" href="#نصب-سریع" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
-<p>اسکریپت می‌پرسد که آیا می‌خواهید پورت و اطلاعات ورود را خودتان انتخاب کنید. هر چه وارد نکنید تصادفی ساخته می‌شود، از جمله نام کاربری، رمز و مسیر. برای دیدن دوبارهٔ آن‌ها:</p>
+<p>در نصب تازه، اسکریپت فقط می‌پرسد که آیا می‌خواهید پورت را خودتان انتخاب کنید. نام کاربری، رمز و مسیر تصادفی ساخته می‌شوند و اگر پورتی انتخاب نکنید، پورت هم تصادفی است. برای دیدن دوبارهٔ آن‌ها:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>x-ui<span class="w"> </span>settings
 </code></pre></div>
 <div class="admonition warning">
@@ -1909,7 +1925,7 @@
 <p>برای نصب خودکار مناسب است. هر متغیری که ننویسید مقدار تصادفی می‌گیرد.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nv">XUI_NONINTERACTIVE</span><span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="nv">XUI_USERNAME</span><span class="o">=</span>me<span class="w"> </span><span class="nv">XUI_PASSWORD</span><span class="o">=</span><span class="s1">'a-long-password'</span><span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nv">XUI_PANEL_PORT</span><span class="o">=</span><span class="m">20530</span><span class="w"> </span><span class="nv">XUI_WEB_BASE_PATH</span><span class="o">=</span>abc123<span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh<span class="o">)</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
 <p>این مقدارها فقط وقتی اعمال می‌شوند که ورود پنل هنوز <code>admin</code> پیش‌فرض باشد. تنظیمات پنل موجود عوض نمی‌شود.</p>
 <h2 id="داکر">داکر<a class="headerlink" href="#داکر" title="Permanent link">&para;</a></h2>
@@ -1932,13 +1948,14 @@
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
 </code></pre></div>
+<p>همین ایمیج با نام <code>ghcr.io/alireza0/x-ui</code> هم منتشر می‌شود.</p>
 <ul>
 <li>پنل روی پورت <code>54321</code> با <code>admin</code> / <code>admin</code> باز می‌شود. <strong>همان لحظه رمز و مسیر را عوض کنید.</strong></li>
 <li>با <code>network_mode: host</code> هر ورودی تازه بدون تعریف پورت کار می‌کند.</li>
 <li><code>NET_ADMIN</code> برای محدودیت IP لازم است.</li>
 </ul>
 <h2 id="ویندوز">ویندوز<a class="headerlink" href="#ویندوز" title="Permanent link">&para;</a></h2>
-<p>فایل ویندوز را از <a href="https://github.com/alireza0/x-ui/releases">صفحهٔ نسخه‌ها</a> بگیرید و اجرا کنید. پنل در <code>http://localhost:54321</code> با <code>admin</code> / <code>admin</code> باز می‌شود. اسکریپت مدیریت و محدودیت IP فقط در لینوکس کار می‌کنند.</p>
+<p>فایل <code>x-ui-windows-amd64.zip</code> را از <a href="https://github.com/alireza0/x-ui/releases">صفحهٔ نسخه‌ها</a> بگیرید، از حالت فشرده خارج کنید و <code>xui-release.exe</code> را اجرا کنید. پنل در <code>http://localhost:54321</code> با <code>admin</code> / <code>admin</code> باز می‌شود. اسکریپت مدیریت و محدودیت IP فقط در لینوکس کار می‌کنند.</p>
 <h2 id="ارتقا">ارتقا<a class="headerlink" href="#ارتقا" title="Permanent link">&para;</a></h2>
 <p>اول <a href="../backup/">پشتیبان بگیرید</a>.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">اسکریپت</label><label for="__tabbed_1_2">داکر</label></div>
@@ -1965,6 +1982,7 @@
 <h2 id="نصب-یک-نسخه-مشخص">نصب یک نسخهٔ مشخص<a class="headerlink" href="#نصب-یک-نسخه-مشخص" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span><span class="m">1</span>.8.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/alireza0/x-ui/</span><span class="nv">$VERSION</span><span class="s2">/install.sh"</span><span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
 </code></pre></div>
+<p>نام بعضی نسخه‌ها با <code>v</code> شروع می‌شود، مثل <code>v1.15.0</code>. نام را دقیقاً همان‌طور بنویسید که در <a href="https://github.com/alireza0/x-ui/releases">صفحهٔ نسخه‌ها</a> آمده است.</p>
 <p>دیتابیس جدیدتر ممکن است با نسخهٔ قدیمی کار نکند. پشتیبانی را بازیابی کنید که با همان نسخه گرفته شده باشد.</p>
 <h2 id="فایلها">فایل‌ها<a class="headerlink" href="#فایلها" title="Permanent link">&para;</a></h2>
 <table>

@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/s-ui/manage/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/s-ui/manage/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/s-ui/manage/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/s-ui/manage/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1822,7 +1838,7 @@
 </tr>
 <tr>
 <td>5 تا 7</td>
-<td>بازنشانی، تعیین یا نمایش ورود مدیر</td>
+<td>بازنشانی یا تعیین ورود مدیر، نمایش نام کاربری</td>
 </tr>
 <tr>
 <td>8 تا 10</td>
@@ -1869,7 +1885,7 @@
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="nb">cd</span><span class="w"> </span>/usr/local/s-ui
 <a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>./sui<span class="w"> </span>-v<span class="w">                                          </span><span class="c1"># نسخهٔ پنل و sing-box</span>
 <a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>./sui<span class="w"> </span>uri<span class="w">                                         </span><span class="c1"># آدرس پنل</span>
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>./sui<span class="w"> </span>admin<span class="w"> </span>-show<span class="w">                                 </span><span class="c1"># نمایش اطلاعات ورود</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>./sui<span class="w"> </span>admin<span class="w"> </span>-show<span class="w">                                 </span><span class="c1"># نمایش نام کاربری</span>
 <a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>./sui<span class="w"> </span>admin<span class="w"> </span>-username<span class="w"> </span>me<span class="w"> </span>-password<span class="w"> </span><span class="s1">'secret'</span><span class="w">       </span><span class="c1"># تعیین اطلاعات ورود</span>
 <a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>./sui<span class="w"> </span>setting<span class="w"> </span>-show<span class="w">                               </span><span class="c1"># نمایش تنظیمات</span>
 <a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>./sui<span class="w"> </span>setting<span class="w"> </span>-port<span class="w"> </span><span class="m">20950</span><span class="w"> </span>-path<span class="w"> </span>/abc123/<span class="w">          </span><span class="c1"># پورت و مسیر پنل</span>
@@ -1879,7 +1895,11 @@
 <a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>./sui<span class="w"> </span>setting<span class="w"> </span>-clearCert<span class="w">                          </span><span class="c1"># حذف گواهی و برگشت به http</span>
 <a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>systemctl<span class="w"> </span>restart<span class="w"> </span>s-ui
 </code></pre></div>
-<p>گزینهٔ <code>-reset</code> بعد از <code>admin</code> یا <code>setting</code> مقدارهای پیش‌فرض را برمی‌گرداند.</p>
+<p>دستور <code>./sui admin -reset</code> نام کاربری را به <code>admin</code> برمی‌گرداند و رمز تازه می‌پرسد. با <code>-yes</code> چیزی نمی‌پرسد و اطلاعات ورود <code>admin</code> / <code>admin</code> می‌شود.</p>
+<div class="admonition danger">
+<p class="admonition-title">خطر</p>
+<p>دستور <code>./sui setting -reset</code> <strong>همهٔ</strong> تنظیمات را پاک می‌کند، از جمله مسیر گواهی‌ها و پیکربندی پایهٔ هسته. قوانین مسیریابی، سرورها و قوانین DNS هم به حالت پیش‌فرض برمی‌گردند. اول <a href="../backup/">پشتیبان بگیرید</a>.</p>
+</div>
 <p>پشتیبان‌گیری از خط فرمان:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>./sui<span class="w"> </span>backup<span class="w"> </span>-output<span class="w"> </span>/root/s-ui-<span class="k">$(</span>date<span class="w"> </span>+%F<span class="k">)</span>.db<span class="w"> </span>-exclude<span class="w"> </span>changes,stats
 </code></pre></div>
@@ -1910,6 +1930,11 @@
 <td><code>SUI_DB_FOLDER</code></td>
 <td><code>db</code></td>
 <td>پوشهٔ دیتابیس</td>
+</tr>
+<tr>
+<td><code>SUI_UID</code> و <code>SUI_GID</code></td>
+<td>خالی (root)</td>
+<td>فقط داکر: اجرای پنل با این کاربر. ورودی TUN و پورت پنل کمتر از 1024 به root نیاز دارند</td>
 </tr>
 </tbody>
 </table>

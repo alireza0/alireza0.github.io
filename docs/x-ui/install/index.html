@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/x-ui/install/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/x-ui/install/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/x-ui/install/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/x-ui/install/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/x-ui/install/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/x-ui/install/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1894,11 +1910,11 @@
 
 
 <h1 id="installing-x-ui">Installing x-ui<a class="headerlink" href="#installing-x-ui" title="Permanent link">&para;</a></h1>
-<p>You need a Linux server and root access. The supported architectures are amd64, arm64, armv7 and 386. <a href="../../general/server/">Prepare the server</a> first.</p>
+<p>You need a Linux server and root access. The supported architectures are amd64, arm64, armv7, armv6, armv5, 386 and s390x. <a href="../../general/server/">Prepare the server</a> first.</p>
 <h2 id="quick-install">Quick install<a class="headerlink" href="#quick-install" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh<span class="o">)</span>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
-<p>The script asks whether you want to choose the port and login yourself. Whatever you leave out gets a random value, including the username, password and path. To see them again:</p>
+<p>On a new install the script asks only whether you want to choose the port yourself. The username, password and path get random values, and so does the port if you do not choose one. To see them again:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>x-ui<span class="w"> </span>settings
 </code></pre></div>
 <div class="admonition warning">
@@ -1909,7 +1925,7 @@
 <p>Useful for automation. Any variable you leave out gets a random value.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nv">XUI_NONINTERACTIVE</span><span class="o">=</span><span class="m">1</span><span class="w"> </span><span class="nv">XUI_USERNAME</span><span class="o">=</span>me<span class="w"> </span><span class="nv">XUI_PASSWORD</span><span class="o">=</span><span class="s1">'a-long-password'</span><span class="w"> </span><span class="se">\</span>
 <a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a><span class="nv">XUI_PANEL_PORT</span><span class="o">=</span><span class="m">20530</span><span class="w"> </span><span class="nv">XUI_WEB_BASE_PATH</span><span class="o">=</span>abc123<span class="w"> </span><span class="se">\</span>
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh<span class="o">)</span>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span>https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh<span class="o">)</span>
 </code></pre></div>
 <p>These values apply only while the panel still has the default <code>admin</code> login. They do not change an existing setup.</p>
 <h2 id="docker">Docker<a class="headerlink" href="#docker" title="Permanent link">&para;</a></h2>
@@ -1932,13 +1948,14 @@
 </code></pre></div>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>docker<span class="w"> </span>compose<span class="w"> </span>up<span class="w"> </span>-d
 </code></pre></div>
+<p>The same image is also published as <code>ghcr.io/alireza0/x-ui</code>.</p>
 <ul>
 <li>The panel opens on port <code>54321</code> with <code>admin</code> / <code>admin</code>. <strong>Change both the login and the path right away.</strong></li>
 <li><code>network_mode: host</code> lets every new inbound work without mapping its port.</li>
 <li><code>NET_ADMIN</code> is needed for the IP limit.</li>
 </ul>
 <h2 id="windows">Windows<a class="headerlink" href="#windows" title="Permanent link">&para;</a></h2>
-<p>Download the Windows file from the <a href="https://github.com/alireza0/x-ui/releases">releases page</a> and run it. The panel opens at <code>http://localhost:54321</code> with <code>admin</code> / <code>admin</code>. The management script and the IP limit work only on Linux.</p>
+<p>Download <code>x-ui-windows-amd64.zip</code> from the <a href="https://github.com/alireza0/x-ui/releases">releases page</a>, unzip it and run <code>xui-release.exe</code>. The panel opens at <code>http://localhost:54321</code> with <code>admin</code> / <code>admin</code>. The management script and the IP limit work only on Linux.</p>
 <h2 id="upgrade">Upgrade<a class="headerlink" href="#upgrade" title="Permanent link">&para;</a></h2>
 <p>Take a <a href="../backup/">backup</a> first.</p>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:2"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Script</label><label for="__tabbed_1_2">Docker</label></div>
@@ -1965,6 +1982,7 @@
 <h2 id="install-a-specific-version">Install a specific version<a class="headerlink" href="#install-a-specific-version" title="Permanent link">&para;</a></h2>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a><span class="nv">VERSION</span><span class="o">=</span><span class="m">1</span>.8.0<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>bash<span class="w"> </span>&lt;<span class="o">(</span>curl<span class="w"> </span>-Ls<span class="w"> </span><span class="s2">"https://raw.githubusercontent.com/alireza0/x-ui/</span><span class="nv">$VERSION</span><span class="s2">/install.sh"</span><span class="o">)</span><span class="w"> </span><span class="nv">$VERSION</span>
 </code></pre></div>
+<p>Some version names start with <code>v</code>, such as <code>v1.15.0</code>. Write the name exactly as it appears on the <a href="https://github.com/alireza0/x-ui/releases">releases page</a>.</p>
 <p>A newer database may not work with an older version. Restore a backup that was made with that version.</p>
 <h2 id="files">Files<a class="headerlink" href="#files" title="Permanent link">&para;</a></h2>
 <table>

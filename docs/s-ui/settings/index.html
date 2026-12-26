@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/s-ui/settings/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/s-ui/settings/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/s-ui/settings/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/s-ui/settings/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/s-ui/settings/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/s-ui/settings/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1885,7 +1901,7 @@
 <tr>
 <td>Timezone Location</td>
 <td><code>Asia/Tehran</code></td>
-<td>Affects the resets and the displayed times</td>
+<td>Affects the scheduled resets. Ignored on Windows</td>
 </tr>
 </tbody>
 </table>
@@ -1897,9 +1913,9 @@
 <h2 id="admins">Admins<a class="headerlink" href="#admins" title="Permanent link">&para;</a></h2>
 <p>On the <strong>Admins</strong> page you change the login, read the change log and create <a href="../api/">API</a> tokens. After 10 wrong passwords, sign-in is locked for 10 minutes.</p>
 <h2 id="basics">Basics<a class="headerlink" href="#basics" title="Permanent link">&para;</a></h2>
-<p>The core's general options: log level, default outbound, default DNS, NTP and the Clash API. Do not open the Clash API to the internet. If you need it, listen on <code>127.0.0.1</code> and set a secret.</p>
+<p>The core's general options: log level, NTP and the Clash API. The default outbound and the default DNS resolver are on the <a href="../routing/">Rules</a> page. Do not open the Clash API to the internet. If you need it, listen on <code>127.0.0.1</code> and set a secret.</p>
 <h2 id="maintenance">Maintenance<a class="headerlink" href="#maintenance" title="Permanent link">&para;</a></h2>
-<p><strong>Maintenance</strong> stops the core and keeps it stopped, for example while you move to another server. Without it, the panel starts a stopped core again after a few seconds. Users cannot connect until you turn it off.</p>
+<p><strong>Stop Core</strong> on the Settings page starts maintenance mode: it stops the core and keeps it stopped, for example while you move to another server. Without it, the panel starts a stopped core again after a few seconds. Users cannot connect until you press <strong>Start Core</strong>.</p>
 
 
 

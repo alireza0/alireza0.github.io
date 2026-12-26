@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/x-ui/inbounds/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/x-ui/inbounds/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/x-ui/inbounds/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/x-ui/inbounds/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/x-ui/inbounds/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/x-ui/inbounds/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -2000,16 +2016,16 @@
 <td>The client's unique name in the panel. It does not have to be a real address</td>
 </tr>
 <tr>
-<td>ID / Password</td>
-<td>The key for the connection</td>
+<td>ID / Password / Auth Password</td>
+<td>The key for the connection. The name depends on the protocol</td>
 </tr>
 <tr>
 <td>Subscription</td>
-<td>The subscription ID. Clients with the same ID appear in one <a href="../subscription/">subscription</a></td>
+<td>The subscription ID. Clients with the same ID appear in one <a href="../subscription/">subscription</a>. Shown when the subscription service is on</td>
 </tr>
 <tr>
-<td>Telegram ChatID</td>
-<td>Lets the user ask the <a href="../telegram/">bot</a> about their usage</td>
+<td>Telegram ID</td>
+<td>The user's numeric ID or username. Lets them ask the <a href="../telegram/">bot</a> about their usage. Shown when the bot is on</td>
 </tr>
 <tr>
 <td>Total Traffic</td>
@@ -2048,7 +2064,7 @@
 </ul>
 <h2 id="useful-actions">Useful actions<a class="headerlink" href="#useful-actions" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Clone</strong> copies an inbound with new keys and no clients.</li>
+<li><strong>Clone</strong> copies an inbound to a random port. The transport and security settings, including the REALITY keys, stay the same. The protocol settings and clients start fresh.</li>
 <li><strong>Export Inbound</strong> and <strong>Import an Inbound</strong> move one inbound to another server.</li>
 <li><strong>Reset Clients Traffic</strong> and <strong>Delete Depleted Clients</strong> are in the inbound's menu.</li>
 <li>Search looks through all inbounds and clients.</li>

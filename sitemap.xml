@@ -6,6 +6,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/about/</loc>
@@ -13,6 +15,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/about/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/about/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/</loc>
@@ -20,6 +24,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/general/clients/</loc>
@@ -27,6 +33,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/clients/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/clients/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/general/faq/</loc>
@@ -34,6 +42,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/faq/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/faq/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/general/protocols/</loc>
@@ -41,6 +51,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/protocols/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/protocols/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/general/server/</loc>
@@ -48,6 +60,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/server/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/server/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/</loc>
@@ -55,6 +69,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/api/</loc>
@@ -62,6 +78,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/api/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/api/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/backup/</loc>
@@ -69,6 +87,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/backup/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/backup/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/inbounds/</loc>
@@ -76,6 +96,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/inbounds/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/inbounds/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/install/</loc>
@@ -83,6 +105,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/install/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/install/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/manage/</loc>
@@ -90,6 +114,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/manage/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/manage/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/routing/</loc>
@@ -97,6 +123,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/routing/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/settings/</loc>
@@ -104,6 +132,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/settings/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/settings/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/s-ui/subscription/</loc>
@@ -111,6 +141,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/subscription/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/subscription/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/</loc>
@@ -118,6 +150,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/chains/</loc>
@@ -125,6 +159,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/chains/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/chains/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/fallback/</loc>
@@ -132,6 +168,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/fallback/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/fallback/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/firewall/</loc>
@@ -139,6 +177,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/firewall/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/firewall/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/https/</loc>
@@ -146,6 +186,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/https/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/https/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/reverse/</loc>
@@ -153,6 +195,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/reverse/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/reverse/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/security/routing/</loc>
@@ -160,6 +204,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/routing/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/</loc>
@@ -167,6 +213,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/api/</loc>
@@ -174,6 +222,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/api/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/api/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/backup/</loc>
@@ -181,6 +231,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/backup/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/backup/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/inbounds/</loc>
@@ -188,6 +240,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/inbounds/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/inbounds/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/install/</loc>
@@ -195,6 +249,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/install/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/install/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/manage/</loc>
@@ -202,6 +258,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/manage/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/manage/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/routing/</loc>
@@ -209,6 +267,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/routing/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/settings/</loc>
@@ -216,6 +276,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/settings/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/settings/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/subscription/</loc>
@@ -223,6 +285,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/subscription/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/subscription/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/docs/x-ui/telegram/</loc>
@@ -230,6 +294,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/telegram/"/>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/telegram/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/</loc>
@@ -237,6 +303,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/about/</loc>
@@ -244,6 +312,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/about/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/about/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/</loc>
@@ -251,6 +321,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/general/clients/</loc>
@@ -258,6 +330,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/clients/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/clients/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/general/faq/</loc>
@@ -265,6 +339,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/faq/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/faq/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/general/protocols/</loc>
@@ -272,6 +348,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/protocols/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/protocols/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/general/server/</loc>
@@ -279,6 +357,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/server/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/server/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/</loc>
@@ -286,6 +366,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/api/</loc>
@@ -293,6 +375,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/api/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/api/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/backup/</loc>
@@ -300,6 +384,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/backup/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/backup/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/inbounds/</loc>
@@ -307,6 +393,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/inbounds/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/inbounds/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/install/</loc>
@@ -314,6 +402,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/install/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/install/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/manage/</loc>
@@ -321,6 +411,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/manage/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/manage/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/routing/</loc>
@@ -328,6 +420,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/routing/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/settings/</loc>
@@ -335,6 +429,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/settings/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/settings/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/s-ui/subscription/</loc>
@@ -342,6 +438,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/subscription/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/subscription/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/</loc>
@@ -349,6 +447,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/chains/</loc>
@@ -356,6 +456,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/chains/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/chains/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/fallback/</loc>
@@ -363,6 +465,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/fallback/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/fallback/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/firewall/</loc>
@@ -370,6 +474,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/firewall/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/firewall/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/https/</loc>
@@ -377,6 +483,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/https/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/https/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/reverse/</loc>
@@ -384,6 +492,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/reverse/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/reverse/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/security/routing/</loc>
@@ -391,6 +501,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/routing/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/</loc>
@@ -398,6 +510,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/api/</loc>
@@ -405,6 +519,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/api/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/api/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/backup/</loc>
@@ -412,6 +528,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/backup/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/backup/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/inbounds/</loc>
@@ -419,6 +537,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/inbounds/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/inbounds/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/install/</loc>
@@ -426,6 +546,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/install/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/install/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/manage/</loc>
@@ -433,6 +555,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/manage/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/manage/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/routing/</loc>
@@ -440,6 +564,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/routing/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/routing/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/settings/</loc>
@@ -447,6 +573,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/settings/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/settings/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/subscription/</loc>
@@ -454,6 +582,8 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/subscription/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/subscription/"/>
     </url>
     <url>
         <loc>https://docs.alireza0.dev/fa/docs/x-ui/telegram/</loc>
@@ -461,5 +591,601 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/telegram/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/telegram/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/about/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/about/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/about/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/about/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/general/clients/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/clients/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/general/faq/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/faq/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/general/protocols/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/protocols/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/general/server/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/server/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/s-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/chains/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/chains/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/fallback/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/fallback/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/firewall/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/firewall/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/https/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/https/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/reverse/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/reverse/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/security/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/zh/docs/x-ui/telegram/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/telegram/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/about/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/about/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/about/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/about/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/general/clients/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/clients/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/general/faq/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/faq/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/general/protocols/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/protocols/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/general/server/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/general/server/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/s-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/s-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/chains/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/chains/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/fallback/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/fallback/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/firewall/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/firewall/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/https/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/https/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/reverse/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/reverse/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/security/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/security/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://docs.alireza0.dev/ru/docs/x-ui/telegram/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://docs.alireza0.dev/ru/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://docs.alireza0.dev/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://docs.alireza0.dev/fa/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://docs.alireza0.dev/zh/docs/x-ui/telegram/"/>
     </url>
 </urlset>

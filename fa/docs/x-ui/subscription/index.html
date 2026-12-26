@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/x-ui/subscription/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/x-ui/subscription/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/x-ui/subscription/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/x-ui/subscription/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1854,7 +1870,7 @@
 <h2 id="فعال-کردن">فعال کردن<a class="headerlink" href="#فعال-کردن" title="Permanent link">&para;</a></h2>
 <ol>
 <li>در <strong>تنظیمات پنل ← سابسکریپشن</strong> گزینهٔ <strong>فعال‌سازی سرویس سابسکریپشن</strong> را روشن کنید.</li>
-<li>پورت را تعیین کنید (پیش‌فرض <code>2096</code>) و مسیر <code>/sub/</code> را به چیزی تغییر دهید که حدس زدنش سخت باشد.</li>
+<li>پورت را تعیین کنید (پیش‌فرض <code>2096</code>) و مسیر <code>/sub/</code> را به چیزی تغییر دهید که حدس زدنش سخت باشد. در تب <strong>سابسکریپشن Json</strong> همین کار را برای <code>/json/</code> هم بکنید.</li>
 <li>دامنه و مسیر گواهی را وارد کنید تا لینک <code>https</code> باشد.</li>
 <li>ذخیره کنید و پنل را ری‌استارت کنید.</li>
 <li>پورت را در فایروال باز کنید.</li>
@@ -1913,18 +1929,18 @@
 <h2 id="سابسکریپشن-json">سابسکریپشن JSON<a class="headerlink" href="#سابسکریپشن-json" title="Permanent link">&para;</a></h2>
 <p>تب <strong>سابسکریپشن Json</strong> گزینه‌هایی برای نرم‌افزارهای دارای هستهٔ Xray اضافه می‌کند:</p>
 <ul>
-<li><strong>فرگمنت</strong> پیام آغاز TLS را تکه‌تکه می‌کند تا بعضی فیلترها آن را تشخیص ندهند.</li>
-<li><strong>Noises</strong> پیش از اتصال بسته‌های اضافه می‌فرستد.</li>
 <li><strong>ماکس (Mux)</strong> چند اتصال را در یکی جا می‌دهد. همراه Vision استفاده نکنید.</li>
 <li><strong>اتصال مستقیم</strong> سایت‌ها و آدرس‌های یک کشور را مستقیم باز می‌کند.</li>
-<li><strong>قوانین مسیریابی سفارشی (JSON)</strong> قوانین شما را جایگزین قوانین آماده می‌کند.</li>
+<li><strong>قوانین مسیریابی سفارشی (JSON)</strong> قوانین شما را جایگزین قوانین آماده می‌کند. این گزینه داخل <strong>اتصال مستقیم</strong> است.</li>
 </ul>
+<p>فرگمنت، که پیام آغاز TLS را تکه‌تکه می‌کند تا بعضی فیلترها آن را تشخیص ندهند، در خود ورودی تنظیم می‌شود: در یک ردیف <strong>External Proxy</strong> تیک <strong>فرگمنت</strong> را بزنید.</p>
 <h2 id="اگر-کار-نکرد">اگر کار نکرد<a class="headerlink" href="#اگر-کار-نکرد" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>هیچ چیز باز نمی‌شود:</strong> سرویس خاموش است، پنل ری‌استارت نشده یا پورت بسته است.</li>
 <li><strong>به‌جای کانفیگ خطا می‌آید:</strong> شناسه اشتباه است یا کاربر غیرفعال است.</li>
 <li><strong>آدرس داخل کانفیگ‌ها اشتباه است:</strong> سابسکریپشن را با دامنه باز کنید نه آی‌پی، یا در ورودی <strong>External Proxy</strong> تعریف کنید.</li>
 <li><strong>MASQUE در لینک‌ها نیست:</strong> این پروتکل لینک اشتراک ندارد و فقط در خروجی JSON می‌آید.</li>
+<li><strong>ورودی دیگری در سابسکریپشن نیست:</strong> فقط VLESS، VMess، Trojan، Shadowsocks، Hysteria و MASQUE در سابسکریپشن می‌آیند.</li>
 </ul>
 
 

@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/s-ui/subscription/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/s-ui/subscription/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/s-ui/subscription/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/s-ui/subscription/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/s-ui/subscription/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/s-ui/subscription/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -2020,6 +2036,7 @@
 <li><code>filter</code> puts servers in a group when their name matches.</li>
 <li><strong>Disable Default Groups</strong> leaves out <code>Proxy</code> and <code>Auto</code>. Every group named in the rules must then exist in your template.</li>
 <li>With <strong>Support 'all'</strong>, the word <code>all</code> in a group's <code>proxies</code> means every server.</li>
+<li><strong>Enable UDP by default</strong> adds <code>udp: true</code> to the servers. Mihomo keeps UDP off without it.</li>
 </ul>
 <h2 id="if-it-does-not-work">If it does not work<a class="headerlink" href="#if-it-does-not-work" title="Permanent link">&para;</a></h2>
 <table>
@@ -2039,8 +2056,8 @@
 <td>No inbound is chosen for the client</td>
 </tr>
 <tr>
-<td>Snell is missing in Clash</td>
-<td>Clash cannot take per-user Snell keys. Use JSON</td>
+<td>Snell, Naive or ShadowTLS is missing in Clash</td>
+<td>The Clash output leaves them out. Use JSON</td>
 </tr>
 <tr>
 <td><code>rule-set not found</code> in the app</td>

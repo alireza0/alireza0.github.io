@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/security/routing/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/security/routing/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/security/routing/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/security/routing/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1887,7 +1903,7 @@
 <p>برای سمت کاربر: <strong>تنظیمات پنل ← سابسکریپشن Json ← اتصال مستقیم</strong>. این گزینه فقط روی سابسکریپشن JSON اثر دارد.</p>
 </div>
 <div class="tabbed-block">
-<p><strong>قوانین ← مجموعه‌های آماده</strong>: <strong>Iran</strong> را اضافه کنید و بعد قانونی با <code>geosite-ir</code> و <code>geoip-ir</code> و فرمان <strong>Reject</strong> بسازید.</p>
+<p><strong>قوانین ← مجموعه‌های آماده</strong>: <strong>Site-Iran</strong> و <strong>IP-Iran</strong> را اضافه کنید و بعد قانونی با <code>geosite-ir</code> و <code>geoip-ir</code> و فرمان <strong>Reject</strong> بسازید.</p>
 <p>برای سمت کاربر از <a href="../../s-ui/subscription/#json-template">الگوی JSON یا Clash</a> استفاده کنید.</p>
 </div>
 </div>
@@ -1907,7 +1923,7 @@
 <p>پورت <code>25</code> خروجی را ببندید. وگرنه دستگاه آلودهٔ یک کاربر می‌تواند از سرور شما هرزنامه بفرستد و آی‌پی سرور وارد فهرست‌های سیاه شود.</p>
 <h2 id="۵-تبلیغات-ردیابها-و-بدافزار">۵. تبلیغات، ردیاب‌ها و بدافزار<a class="headerlink" href="#۵-تبلیغات-ردیابها-و-بدافزار" title="Permanent link">&para;</a></h2>
 <ul>
-<li>فهرست تبلیغات را ببندید: <code>geosite:category-ads-all</code> در x-ui یا <strong>Ads</strong> در مجموعه‌های آمادهٔ s-ui.</li>
+<li>فهرست تبلیغات را ببندید: <code>geosite:category-ads-all</code> در x-ui یا <strong>Site-Ads</strong> در مجموعه‌های آمادهٔ s-ui.</li>
 <li>DNS فیلترکننده روی سرور موارد بیشتری را می‌بندد. آدرس <a href="https://adguard-dns.io/en/public-dns.html">AdGuard DNS</a> برابر <code>https://dns.adguard-dns.com/dns-query</code> است. آن را در بخش DNS پنل وارد کنید.</li>
 </ul>
 <p>بستن بیش از حد، بعضی سایت‌ها و برنامه‌ها را خراب می‌کند. اگر کاربری مشکلی گزارش داد، اول قانون تبلیغات را خاموش کنید و دوباره آزمایش کنید.</p>

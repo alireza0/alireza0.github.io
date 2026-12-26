@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/x-ui/api/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/x-ui/api/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/x-ui/api/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/x-ui/api/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/x-ui/api/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/x-ui/api/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1806,7 +1822,7 @@
 
 
 <h1 id="api">API<a class="headerlink" href="#api" title="Permanent link">&para;</a></h1>
-<p>Everything you do in the panel is also possible through the API. The full reference for your version is on the <strong>API Docs</strong> page of the panel. The same reference is available as an OpenAPI file at <code>xui/API/openapi.json</code>.</p>
+<p>Inbounds, clients, outbounds, routing rules and server actions are also available through the API. Panel settings and the Xray template are not part of it. The full reference for your version is on the <strong>API Docs</strong> page of the panel. The same reference is available as an OpenAPI file at <code>xui/API/openapi.json</code>.</p>
 <h2 id="log-in">Log in<a class="headerlink" href="#log-in" title="Permanent link">&para;</a></h2>
 <p>The API uses the login session. In these examples the panel's address is <code>https://example.com:20530/abc123/</code>.</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nv">BASE</span><span class="o">=</span><span class="s1">'https://example.com:20530/abc123'</span>
@@ -1919,7 +1935,7 @@
 </tr>
 </tbody>
 </table>
-<p><code>:clientId</code> depends on the protocol: the UUID for VLESS and VMess, the password for Trojan, and the email for Shadowsocks.</p>
+<p><code>:clientId</code> depends on the protocol: the UUID for VLESS and VMess, the password for Trojan, the auth password for Hysteria, and the email for Shadowsocks, WireGuard and MASQUE.</p>
 <h2 id="add-a-client">Add a client<a class="headerlink" href="#add-a-client" title="Permanent link">&para;</a></h2>
 <p><code>settings</code> is a JSON <strong>string</strong>, not an object. The time is in milliseconds and the traffic in bytes. This adds a client with 50 GB to inbound <code>1</code>:</p>
 <div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>curl<span class="w"> </span>-b<span class="w"> </span>cookies.txt<span class="w"> </span>-X<span class="w"> </span>POST<span class="w"> </span><span class="s2">"</span><span class="nv">$BASE</span><span class="s2">/xui/API/inbounds/addClient"</span><span class="w"> </span><span class="se">\</span>

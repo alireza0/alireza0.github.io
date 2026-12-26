@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/s-ui/routing/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/s-ui/routing/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/s-ui/routing/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/s-ui/routing/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/s-ui/routing/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/s-ui/routing/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1913,9 +1929,9 @@
 <li><strong>Selector:</strong> you choose one of them.</li>
 <li><strong>URLTest:</strong> the core tests them and uses the fastest one.</li>
 </ul>
-<p>The <strong>default outbound</strong> for traffic without a rule is on the <strong>Basics</strong> page. If it is not set, sing-box uses the first outbound in the list.</p>
+<p>The <strong>default outbound</strong> for traffic without a rule is on the <strong>Rules</strong> page, under <strong>Routing</strong>. If it is not set, sing-box uses the first outbound in the list.</p>
 <h2 id="endpoints-and-warp">Endpoints and WARP<a class="headerlink" href="#endpoints-and-warp" title="Permanent link">&para;</a></h2>
-<p>WireGuard, WARP, Tailscale, OpenVPN and OpenConnect are on the <strong>Endpoints</strong> page. An endpoint can be used in rules like an outbound.</p>
+<p>WireGuard, WARP, Tailscale, OpenVPN and OpenConnect are on the <strong>Endpoints</strong> page. An endpoint can be used in rules like an outbound. <strong>Import</strong> on that page reads a WireGuard <code>.conf</code>, an OpenVPN <code>.ovpn</code> or sing-box JSON.</p>
 <p>To get a second address for sites that refuse your server's IP, add a <strong>WARP</strong> endpoint and send those sites to its tag with a rule.</p>
 <h2 id="rules">Rules<a class="headerlink" href="#rules" title="Permanent link">&para;</a></h2>
 <p><img alt="Reordering rules" class="shot" src="../../img/s-ui-drag-drop-rules.png" /></p>
@@ -1933,7 +1949,7 @@
 <td>Finds the site's name, so that domain rules can work</td>
 </tr>
 <tr>
-<td>Hijack DNS</td>
+<td>DNS</td>
 <td>Sends DNS requests to the core's own DNS</td>
 </tr>
 <tr>
@@ -1941,15 +1957,15 @@
 <td>Turns the name into an IP, so that IP rules can work</td>
 </tr>
 <tr>
-<td>Reject private and CGNAT addresses</td>
-<td>Stops users from reaching the server's internal network</td>
+<td>Block private</td>
+<td>Rejects private and CGNAT addresses, to stop users from reaching the server's internal network</td>
 </tr>
 </tbody>
 </table>
 <p>Keep these at the top. Put your own rules after them. Changing a rule does not disconnect users.</p>
 <h3 id="example-block-ads-and-iranian-sites">Example: block ads and Iranian sites<a class="headerlink" href="#example-block-ads-and-iranian-sites" title="Permanent link">&para;</a></h3>
 <ol>
-<li><strong>Rules → Preset Rulesets</strong>: choose <strong>Ads</strong> and <strong>Iran</strong>. They are added with the tags <code>geosite-ads</code>, <code>geosite-ir</code> and <code>geoip-ir</code>.</li>
+<li><strong>Rules → Preset Rulesets</strong>: choose <strong>Site-Ads</strong>, <strong>Site-Iran</strong> and <strong>IP-Iran</strong>. They are added with the tags <code>geosite-ads</code>, <code>geosite-ir</code> and <code>geoip-ir</code>.</li>
 <li>Press <strong>Add Rule</strong>, choose these rule-sets, and set the action to <strong>Reject</strong>.</li>
 <li>Move the rule below the default ones and save.</li>
 </ol>
@@ -1968,7 +1984,7 @@
 <ul>
 <li>To use a filtering DNS, add a server and make it <strong>Final</strong>.</li>
 <li>To resolve some sites elsewhere, add a DNS rule with a rule-set and choose the server.</li>
-<li>Do not delete <code>local</code> before you choose another <strong>Default DNS Resolver</strong> on <strong>Basics</strong>. The core needs it to find the addresses of outbound servers.</li>
+<li>Do not delete <code>local</code> before you choose another <strong>Default DNS Resolver</strong> on the <strong>Rules</strong> page. The core needs it to find the addresses of outbound servers.</li>
 </ul>
 <h2 id="if-a-save-is-refused">If a save is refused<a class="headerlink" href="#if-a-save-is-refused" title="Permanent link">&para;</a></h2>
 <p>The panel tests the new configuration before saving. When sing-box cannot start with it, nothing changes and the message names the wrong part. The usual reasons are a tag that does not exist, a rule-set that was deleted but is still used, or a port that is already taken.</p>

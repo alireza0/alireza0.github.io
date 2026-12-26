@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/security/routing/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/security/routing/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/security/routing/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/security/routing/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/security/routing/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/security/routing/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1887,7 +1903,7 @@
 <p>For the users' side: <strong>Panel Settings → Subscription Json → Direct Connection</strong>. It applies only to the JSON subscription.</p>
 </div>
 <div class="tabbed-block">
-<p><strong>Rules → Preset Rulesets</strong>: add <strong>Iran</strong>, then a rule with <code>geosite-ir</code> and <code>geoip-ir</code> and the action <strong>Reject</strong>.</p>
+<p><strong>Rules → Preset Rulesets</strong>: add <strong>Site-Iran</strong> and <strong>IP-Iran</strong>, then a rule with <code>geosite-ir</code> and <code>geoip-ir</code> and the action <strong>Reject</strong>.</p>
 <p>For the users' side, use the <a href="../../s-ui/subscription/#json-template">JSON or Clash template</a>.</p>
 </div>
 </div>
@@ -1907,7 +1923,7 @@
 <p>Block outgoing port <code>25</code>. An infected device of one user can otherwise send spam through your server, and its IP ends up on blacklists.</p>
 <h2 id="5-ads-trackers-and-malware">5. Ads, trackers and malware<a class="headerlink" href="#5-ads-trackers-and-malware" title="Permanent link">&para;</a></h2>
 <ul>
-<li>Block the ads list: <code>geosite:category-ads-all</code> in x-ui, or <strong>Ads</strong> in s-ui's preset rule-sets.</li>
+<li>Block the ads list: <code>geosite:category-ads-all</code> in x-ui, or <strong>Site-Ads</strong> in s-ui's preset rule-sets.</li>
 <li>A filtering DNS on the server blocks more. <a href="https://adguard-dns.io/en/public-dns.html">AdGuard DNS</a> has the address <code>https://dns.adguard-dns.com/dns-query</code>. Enter it in the panel's DNS section.</li>
 </ul>
 <p>Too much blocking breaks some sites and apps. If a user reports a problem, first turn off the ads rule and test again.</p>

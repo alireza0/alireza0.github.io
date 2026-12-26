@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="./" hreflang="fa">
         
+          <link rel="alternate" href="../../../../zh/docs/s-ui/routing/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../../ru/docs/s-ui/routing/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="./" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../zh/docs/s-ui/routing/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../../ru/docs/s-ui/routing/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1913,9 +1929,9 @@
 <li><strong>Selector:</strong> خودتان یکی را انتخاب می‌کنید.</li>
 <li><strong>URLTest:</strong> هسته آن‌ها را تست می‌کند و سریع‌ترین را به کار می‌برد.</li>
 </ul>
-<p><strong>خروجی پیش‌فرض</strong> برای ترافیک بدون قانون در صفحهٔ <strong>ترازها</strong> است. اگر تعیین نشود، sing-box اولین خروجی فهرست را به کار می‌برد.</p>
+<p><strong>خروجی پیش‌فرض</strong> برای ترافیک بدون قانون در صفحهٔ <strong>قوانین</strong>، بخش <strong>مسیریابی</strong>، است. اگر تعیین نشود، sing-box اولین خروجی فهرست را به کار می‌برد.</p>
 <h2 id="endpoints-and-warp">درگاه‌ها و WARP<a class="headerlink" href="#endpoints-and-warp" title="Permanent link">&para;</a></h2>
-<p>WireGuard، WARP، Tailscale، OpenVPN و OpenConnect در صفحهٔ <strong>درگاه‌ها</strong> هستند. درگاه را می‌توانید مثل خروجی در قوانین به کار ببرید.</p>
+<p>WireGuard، WARP، Tailscale، OpenVPN و OpenConnect در صفحهٔ <strong>درگاه‌ها</strong> هستند. درگاه را می‌توانید مثل خروجی در قوانین به کار ببرید. دکمهٔ <strong>ایمپورت</strong> در همان صفحه فایل <code>.conf</code> وایرگارد، فایل <code>.ovpn</code> اوپن‌وی‌پی‌ان یا JSON سینگ‌باکس را می‌خواند.</p>
 <p>برای گرفتن آدرس دوم جهت سایت‌هایی که آی‌پی سرور شما را قبول نمی‌کنند، یک درگاه <strong>WARP</strong> بسازید و با یک قانون آن سایت‌ها را به برچسبش بفرستید.</p>
 <h2 id="قوانین">قوانین<a class="headerlink" href="#قوانین" title="Permanent link">&para;</a></h2>
 <p><img alt="تغییر ترتیب قوانین" class="shot" src="../../../../docs/img/s-ui-drag-drop-rules.png" /></p>
@@ -1933,7 +1949,7 @@
 <td>نام سایت را پیدا می‌کند تا قوانین دامنه کار کنند</td>
 </tr>
 <tr>
-<td>Hijack DNS</td>
+<td>DNS</td>
 <td>درخواست‌های DNS را به DNS خود هسته می‌فرستد</td>
 </tr>
 <tr>
@@ -1941,15 +1957,15 @@
 <td>نام را به آی‌پی تبدیل می‌کند تا قوانین آی‌پی کار کنند</td>
 </tr>
 <tr>
-<td>رد کردن آدرس‌های خصوصی و CGNAT</td>
-<td>نمی‌گذارد کاربران به شبکهٔ داخلی سرور برسند</td>
+<td>Block private</td>
+<td>آدرس‌های خصوصی و CGNAT را رد می‌کند و نمی‌گذارد کاربران به شبکهٔ داخلی سرور برسند</td>
 </tr>
 </tbody>
 </table>
 <p>این‌ها را بالا نگه دارید و قوانین خودتان را بعد از آن‌ها بگذارید. تغییر قوانین کاربران را قطع نمی‌کند.</p>
 <h3 id="نمونه-مسدود-کردن-تبلیغات-و-سایتهای-ایرانی">نمونه: مسدود کردن تبلیغات و سایت‌های ایرانی<a class="headerlink" href="#نمونه-مسدود-کردن-تبلیغات-و-سایتهای-ایرانی" title="Permanent link">&para;</a></h3>
 <ol>
-<li>در <strong>قوانین ← مجموعه‌های آماده</strong> گزینه‌های <strong>Ads</strong> و <strong>Iran</strong> را انتخاب کنید. با برچسب‌های <code>geosite-ads</code>، <code>geosite-ir</code> و <code>geoip-ir</code> اضافه می‌شوند.</li>
+<li>در <strong>قوانین ← مجموعه‌های آماده</strong> گزینه‌های <strong>Site-Ads</strong>، <strong>Site-Iran</strong> و <strong>IP-Iran</strong> را انتخاب کنید. با برچسب‌های <code>geosite-ads</code>، <code>geosite-ir</code> و <code>geoip-ir</code> اضافه می‌شوند.</li>
 <li><strong>ایجاد قانون</strong> را بزنید، همین مجموعه‌ها را انتخاب کنید و فرمان را <strong>Reject</strong> بگذارید.</li>
 <li>قانون را زیر قوانین پیش‌فرض ببرید و ذخیره کنید.</li>
 </ol>
@@ -1968,7 +1984,7 @@
 <ul>
 <li>برای استفاده از DNS فیلترکننده، یک سرور اضافه کنید و آن را <strong>سرور نهایی</strong> کنید.</li>
 <li>برای اینکه بعضی سایت‌ها از جای دیگری پرسیده شوند، یک قانون DNS با مجموعهٔ موردنظر بسازید و سرور را انتخاب کنید.</li>
-<li>پیش از انتخاب <strong>DNS پیش‌فرض</strong> دیگری در صفحهٔ <strong>ترازها</strong>، سرور <code>local</code> را حذف نکنید. هسته برای پیدا کردن آدرس سرورهای خروجی به آن نیاز دارد.</li>
+<li>پیش از انتخاب <strong>DNS پیش‌فرض</strong> دیگری در صفحهٔ <strong>قوانین</strong>، سرور <code>local</code> را حذف نکنید. هسته برای پیدا کردن آدرس سرورهای خروجی به آن نیاز دارد.</li>
 </ul>
 <h2 id="اگر-ذخیره-نشد">اگر ذخیره نشد<a class="headerlink" href="#اگر-ذخیره-نشد" title="Permanent link">&para;</a></h2>
 <p>پنل پیش از ذخیره، پیکربندی تازه را آزمایش می‌کند. اگر sing-box با آن اجرا نشود، چیزی تغییر نمی‌کند و پیام خطا بخش اشتباه را نام می‌برد. علت معمولاً برچسبی است که وجود ندارد، مجموعه‌ای که حذف شده ولی هنوز استفاده می‌شود، یا پورتی که قبلاً گرفته شده است.</p>

@@ -26,6 +26,10 @@
         
           <link rel="alternate" href="../../../fa/docs/x-ui/subscription/" hreflang="fa">
         
+          <link rel="alternate" href="../../../zh/docs/x-ui/subscription/" hreflang="zh">
+        
+          <link rel="alternate" href="../../../ru/docs/x-ui/subscription/" hreflang="ru">
+        
       
       
       <link rel="icon" href="../../../assets/img/favicon.svg">
@@ -170,6 +174,18 @@
           <li class="md-select__item">
             <a href="../../../fa/docs/x-ui/subscription/" hreflang="fa" class="md-select__link">
               فارسی
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../zh/docs/x-ui/subscription/" hreflang="zh" class="md-select__link">
+              简体中文
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="../../../ru/docs/x-ui/subscription/" hreflang="ru" class="md-select__link">
+              Русский
             </a>
           </li>
         
@@ -1854,7 +1870,7 @@
 <h2 id="turn-it-on">Turn it on<a class="headerlink" href="#turn-it-on" title="Permanent link">&para;</a></h2>
 <ol>
 <li><strong>Panel Settings → Subscription</strong>: turn on <strong>Enable Subscription Service</strong>.</li>
-<li>Set the port (<code>2096</code> by default) and change the path <code>/sub/</code> to something hard to guess.</li>
+<li>Set the port (<code>2096</code> by default) and change the path <code>/sub/</code> to something hard to guess. Do the same for <code>/json/</code> on the <strong>Subscription Json</strong> tab.</li>
 <li>Enter the domain and the certificate's paths, so that the link is <code>https</code>.</li>
 <li>Save and restart the panel.</li>
 <li>Open the port in the firewall.</li>
@@ -1913,18 +1929,18 @@
 <h2 id="json-subscription">JSON subscription<a class="headerlink" href="#json-subscription" title="Permanent link">&para;</a></h2>
 <p>The <strong>Subscription Json</strong> tab adds options for apps with an Xray core:</p>
 <ul>
-<li><strong>Fragmentation</strong> splits the TLS greeting so that some filters do not recognise it.</li>
-<li><strong>Noises</strong> sends extra packets before the connection.</li>
 <li><strong>Mux</strong> puts several connections in one. Do not use it with Vision.</li>
 <li><strong>Direct Connection</strong> sends the sites and addresses of a country directly.</li>
-<li><strong>Custom Routing Rules (JSON)</strong> replaces the ready-made rules with your own.</li>
+<li><strong>Custom Routing Rules (JSON)</strong> replaces the ready-made rules with your own. It is inside <strong>Direct Connection</strong>.</li>
 </ul>
+<p>Fragmentation, which splits the TLS greeting so that some filters do not recognise it, is set in the inbound: tick <strong>Fragment</strong> on an <strong>External Proxy</strong> entry.</p>
 <h2 id="if-it-does-not-work">If it does not work<a class="headerlink" href="#if-it-does-not-work" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Nothing opens:</strong> the service is off, the panel was not restarted, or the port is closed.</li>
 <li><strong>An error instead of configs:</strong> the ID is wrong or the client is disabled.</li>
 <li><strong>A wrong address in the configs:</strong> open the subscription with the domain, not the IP, or set an <strong>External Proxy</strong> in the inbound.</li>
 <li><strong>MASQUE is missing:</strong> it has no share link and appears only in the JSON format.</li>
+<li><strong>Another inbound is missing:</strong> only VLESS, VMess, Trojan, Shadowsocks, Hysteria and MASQUE go into a subscription.</li>
 </ul>
 
 
