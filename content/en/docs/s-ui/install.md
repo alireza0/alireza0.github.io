@@ -10,22 +10,21 @@ You need a server and root access. [Prepare the server](../general/server.md) fi
 | System | Architectures |
 | --- | --- |
 | Linux | amd64, arm64, armv7, armv6, armv5, 386, s390x |
-| Windows | amd64, arm64, 386 |
-| macOS | amd64, arm64 (experimental) |
+| Windows | amd64, arm64 |
 
 ## Linux
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 ```
 
 For another installer language, set `SUI_LANG` to `en`, `fa`, `ru`, `vi`, `zhcn` or `zhtw`:
 
 ```bash
-SUI_LANG=fa bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+SUI_LANG=fa bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 ```
 
-The script asks whether you want to change the settings. If you answer no on a new server, it makes a random username and password. To see the login and the address again:
+The script asks whether you want to change the settings. If you answer no on a new server, it makes a random username and password. If you answer yes but do not change the admin login, a new server keeps `admin` / `admin`: change it at once. The password is stored hashed, so write it down. To see the username and the address again:
 
 ```bash
 /usr/local/s-ui/sui admin -show
@@ -44,11 +43,11 @@ Default values, if you do not change them:
 
 ## Alpine
 
-Alpine has no `bash`, so install it first. The script sets up an OpenRC service.
+Alpine has no `bash` or `curl`, so install them first. The script sets up an OpenRC service.
 
 ```bash
-apk add bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+apk add bash curl
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 rc-service s-ui status
 ```
 
@@ -110,7 +109,7 @@ Take a [backup](backup.md) first.
 ## Install a specific version
 
 ```bash
-VERSION=v1.5.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/$VERSION/install.sh) $VERSION
+VERSION=v1.7.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/$VERSION/install.sh) $VERSION
 ```
 
 ## Files
@@ -121,6 +120,7 @@ VERSION=v1.5.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-u
 | `/usr/local/s-ui/sui` | The program. sing-box is built into it |
 | `/usr/bin/s-ui` | Management script |
 | `/root/cert/`, `/root/cert-CF/` | Certificates made by the script |
+| `/etc/sing-box/self.crt`, `self.key` | Self-signed certificate made by the script |
 
 ## Uninstall
 

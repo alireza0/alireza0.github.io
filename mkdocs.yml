@@ -97,7 +97,7 @@ hooks:
 
 plugins:
   - search:
-      # Split on spaces and punctuation, including Persian marks and the ZWNJ
+      # Split on spaces and punctuation, including Persian marks, the ZWNJ and Chinese word breaks
       separator: '[\s\u200c\u200b\-_,،؛؟:=\[\]()«»"`/]+|\.(?!\d)'
   - i18n:
       docs_structure: folder
@@ -158,6 +158,104 @@ plugins:
             Reverse tunnel: تانل معکوس
             Routing for safety: مسیریابی امن
             About: درباره
+        - locale: zh
+          name: 简体中文
+          build: true
+          site_name: Alireza0 文档
+          site_description: x-ui 与 s-ui 面板文档
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/weather-night
+                  name: 深色模式
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/white-balance-sunny
+                  name: 浅色模式
+          nav_translations:
+            Home: 首页
+            Getting started: 快速开始
+            General: 通用
+            Which panel?: 选择哪个面板？
+            Choosing a protocol: 选择协议
+            Preparing the server: 准备服务器
+            Client apps: 客户端软件
+            FAQ: 常见问题
+            Overview: 概述
+            Installation: 安装
+            Command line: 命令行
+            Inbounds and clients: 入站与客户端
+            Outbounds and routing: 出站与路由
+            Subscription: 订阅
+            Telegram bot: Telegram 机器人
+            Settings: 设置
+            API: API
+            Backup and troubleshooting: 备份与故障排除
+            Security: 安全
+            Security notes: 安全须知
+            Connecting to the panel: 连接面板
+            Firewall: 防火墙
+            Fallback: 回落
+            Proxy chains: 代理链
+            Reverse tunnel: 反向隧道
+            Routing for safety: 安全路由
+            About: 关于
+        - locale: ru
+          name: Русский
+          build: true
+          site_name: Документация Alireza0
+          site_description: Документация панелей x-ui и s-ui
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/weather-night
+                  name: Тёмная тема
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/white-balance-sunny
+                  name: Светлая тема
+          nav_translations:
+            Home: Главная
+            Getting started: Начало работы
+            General: Общее
+            Which panel?: Какую панель выбрать?
+            Choosing a protocol: Выбор протокола
+            Preparing the server: Подготовка сервера
+            Client apps: Клиентские приложения
+            FAQ: Частые вопросы
+            Overview: Обзор
+            Installation: Установка
+            Command line: Командная строка
+            Inbounds and clients: Входящие и клиенты
+            Outbounds and routing: Исходящие и маршрутизация
+            Subscription: Подписка
+            Telegram bot: Telegram-бот
+            Settings: Настройки
+            API: API
+            Backup and troubleshooting: Резервные копии и устранение неполадок
+            Security: Безопасность
+            Security notes: Заметки о безопасности
+            Connecting to the panel: Подключение к панели
+            Firewall: Файрвол
+            Fallback: Fallback
+            Proxy chains: Цепочки прокси
+            Reverse tunnel: Обратный туннель
+            Routing for safety: Безопасная маршрутизация
+            About: О проекте
 
 nav:
   - Home: index.md

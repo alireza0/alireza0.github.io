@@ -24,7 +24,7 @@ If you do only the first part, local sites stop working for the user while the p
 
 === "s-ui"
 
-    **Rules → Preset Rulesets**: add **Iran**, then a rule with `geosite-ir` and `geoip-ir` and the action **Reject**.
+    **Rules → Preset Rulesets**: add **Site-Iran** and **IP-Iran**, then a rule with `geosite-ir` and `geoip-ir` and the action **Reject**.
 
     For the users' side, use the [JSON or Clash template](../s-ui/subscription.md#json-template).
 
@@ -51,7 +51,7 @@ Block outgoing port `25`. An infected device of one user can otherwise send spam
 
 ## 5. Ads, trackers and malware
 
-- Block the ads list: `geosite:category-ads-all` in x-ui, or **Ads** in s-ui's preset rule-sets.
+- Block the ads list: `geosite:category-ads-all` in x-ui, or **Site-Ads** in s-ui's preset rule-sets.
 - A filtering DNS on the server blocks more. [AdGuard DNS](https://adguard-dns.io/en/public-dns.html) has the address `https://dns.adguard-dns.com/dns-query`. Enter it in the panel's DNS section.
 
 Too much blocking breaks some sites and apps. If a user reports a problem, first turn off the ads rule and test again.

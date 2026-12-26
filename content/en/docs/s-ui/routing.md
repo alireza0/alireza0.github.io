@@ -14,11 +14,11 @@ Two special types group other outbounds:
 - **Selector:** you choose one of them.
 - **URLTest:** the core tests them and uses the fastest one.
 
-The **default outbound** for traffic without a rule is on the **Basics** page. If it is not set, sing-box uses the first outbound in the list.
+The **default outbound** for traffic without a rule is on the **Rules** page, under **Routing**. If it is not set, sing-box uses the first outbound in the list.
 
 ## Endpoints and WARP
 
-WireGuard, WARP, Tailscale, OpenVPN and OpenConnect are on the **Endpoints** page. An endpoint can be used in rules like an outbound.
+WireGuard, WARP, Tailscale, OpenVPN and OpenConnect are on the **Endpoints** page. An endpoint can be used in rules like an outbound. **Import** on that page reads a WireGuard `.conf`, an OpenVPN `.ovpn` or sing-box JSON.
 
 To get a second address for sites that refuse your server's IP, add a **WARP** endpoint and send those sites to its tag with a rule.
 
@@ -31,15 +31,15 @@ Rules are checked from top to bottom. A new panel starts with these:
 | Rule | Why |
 | --- | --- |
 | Sniff | Finds the site's name, so that domain rules can work |
-| Hijack DNS | Sends DNS requests to the core's own DNS |
+| DNS | Sends DNS requests to the core's own DNS |
 | Resolve | Turns the name into an IP, so that IP rules can work |
-| Reject private and CGNAT addresses | Stops users from reaching the server's internal network |
+| Block private | Rejects private and CGNAT addresses, to stop users from reaching the server's internal network |
 
 Keep these at the top. Put your own rules after them. Changing a rule does not disconnect users.
 
 ### Example: block ads and Iranian sites
 
-1. **Rules → Preset Rulesets**: choose **Ads** and **Iran**. They are added with the tags `geosite-ads`, `geosite-ir` and `geoip-ir`.
+1. **Rules → Preset Rulesets**: choose **Site-Ads**, **Site-Iran** and **IP-Iran**. They are added with the tags `geosite-ads`, `geosite-ir` and `geoip-ir`.
 2. Press **Add Rule**, choose these rule-sets, and set the action to **Reject**.
 3. Move the rule below the default ones and save.
 
@@ -63,7 +63,7 @@ A new panel has two servers: `local` (the system's DNS) and `public` (DoH to `1.
 
 - To use a filtering DNS, add a server and make it **Final**.
 - To resolve some sites elsewhere, add a DNS rule with a rule-set and choose the server.
-- Do not delete `local` before you choose another **Default DNS Resolver** on **Basics**. The core needs it to find the addresses of outbound servers.
+- Do not delete `local` before you choose another **Default DNS Resolver** on the **Rules** page. The core needs it to find the addresses of outbound servers.
 
 ## If a save is refused
 

@@ -12,7 +12,7 @@ Run `s-ui` without anything else to open the menu.
 | Number | Action |
 | --- | --- |
 | 1 – 4 | Install, update, install a chosen version, uninstall |
-| 5 – 7 | Reset, set or show the admin login |
+| 5 – 7 | Reset or set the admin login, show the username |
 | 8 – 10 | Reset, set or show the panel settings |
 | 11 – 13 | Start, stop, restart |
 | 14, 15 | State, logs |
@@ -42,7 +42,7 @@ The script does not pass on `admin` and `setting`. Run the `sui` program itself.
 cd /usr/local/s-ui
 ./sui -v                                          # panel and sing-box versions
 ./sui uri                                         # the panel's address
-./sui admin -show                                 # show the login
+./sui admin -show                                 # show the username
 ./sui admin -username me -password 'secret'       # set the login
 ./sui setting -show                               # show the settings
 ./sui setting -port 20950 -path /abc123/          # panel port and path
@@ -53,7 +53,10 @@ cd /usr/local/s-ui
 systemctl restart s-ui
 ```
 
-`-reset` after `admin` or `setting` brings back the defaults.
+`./sui admin -reset` sets the username back to `admin` and asks for a new password. With `-yes` it does not ask, and the login becomes `admin` / `admin`.
+
+!!! danger
+    `./sui setting -reset` deletes **all** settings, including the certificate paths and the core's base configuration. Routing rules, DNS servers and DNS rules also go back to the defaults. Take a [backup](backup.md) first.
 
 Backup from the command line:
 
@@ -74,3 +77,4 @@ docker exec -it s-ui ./sui admin -show
 | `SUI_LOG_LEVEL` | `info` | `debug`, `info`, `warn` or `error` |
 | `SUI_DEBUG` | `false` | Debug mode |
 | `SUI_DB_FOLDER` | `db` | Folder of the database |
+| `SUI_UID`, `SUI_GID` | empty (root) | Docker only: run the panel as this user. TUN inbounds and a panel port below 1024 need root |

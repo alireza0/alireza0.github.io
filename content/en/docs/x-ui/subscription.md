@@ -10,7 +10,7 @@ A subscription is one link that always returns the user's latest configs. After 
 ## Turn it on
 
 1. **Panel Settings → Subscription**: turn on **Enable Subscription Service**.
-2. Set the port (`2096` by default) and change the path `/sub/` to something hard to guess.
+2. Set the port (`2096` by default) and change the path `/sub/` to something hard to guess. Do the same for `/json/` on the **Subscription Json** tab.
 3. Enter the domain and the certificate's paths, so that the link is `https`.
 4. Save and restart the panel.
 5. Open the port in the firewall.
@@ -45,11 +45,11 @@ Apps also receive the used and total traffic and the expiry date, and many of th
 
 The **Subscription Json** tab adds options for apps with an Xray core:
 
-- **Fragmentation** splits the TLS greeting so that some filters do not recognise it.
-- **Noises** sends extra packets before the connection.
 - **Mux** puts several connections in one. Do not use it with Vision.
 - **Direct Connection** sends the sites and addresses of a country directly.
-- **Custom Routing Rules (JSON)** replaces the ready-made rules with your own.
+- **Custom Routing Rules (JSON)** replaces the ready-made rules with your own. It is inside **Direct Connection**.
+
+Fragmentation, which splits the TLS greeting so that some filters do not recognise it, is set in the inbound: tick **Fragment** on an **External Proxy** entry.
 
 ## If it does not work
 
@@ -57,3 +57,4 @@ The **Subscription Json** tab adds options for apps with an Xray core:
 - **An error instead of configs:** the ID is wrong or the client is disabled.
 - **A wrong address in the configs:** open the subscription with the domain, not the IP, or set an **External Proxy** in the inbound.
 - **MASQUE is missing:** it has no share link and appears only in the JSON format.
+- **Another inbound is missing:** only VLESS, VMess, Trojan, Shadowsocks, Hysteria and MASQUE go into a subscription.

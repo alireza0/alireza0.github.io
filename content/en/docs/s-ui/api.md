@@ -32,13 +32,13 @@ Every answer has this form. **Errors also come with HTTP 200**, so check `succes
 
 | Path | Result |
 | --- | --- |
-| `clients`, `inbounds` | All, or one with `?id=7` |
+| `clients`, `inbounds` | All, or one with `?id=7`. The list of all clients has no `config` or `links` |
 | `outbounds`, `endpoints`, `services`, `tls` | All objects of this kind |
 | `rules`, `dnsservers`, `dnsrules` | Routing rules, DNS servers and DNS rules |
 | `config`, `settings` | Base core configuration, panel settings |
 | `onlines` | What is online now |
 | `sessions?resource=user&tag=ali` | A client's open connections |
-| `stats?resource=user&tag=ali&limit=100` | Traffic history |
+| `stats?resource=user&tag=ali&limit=100` | Traffic history of the last `limit` hours |
 | `status?r=cpu,mem,net,sys,sbd` | Server and core state |
 | `logs?c=50&l=warning` | Last lines of the log |
 | `changes?k=clients&c=20` | Change log |
@@ -53,7 +53,7 @@ Everything is written with `POST save` and three fields:
 | Field | Value |
 | --- | --- |
 | `object` | `clients`, `tls`, `inbounds`, `outbounds`, `endpoints`, `services`, `rules`, `dnsservers`, `dnsrules`, `config` or `settings` |
-| `action` | `new`, `edit` or `del`. For `settings`: `set` |
+| `action` | `new`, `edit` or `del`. `clients` also has `addbulk`, `editbulk` and `delbulk`; `rules` and `dnsrules` also have `addbulk`, `replace` and `sort`. For `settings`: `set` |
 | `data` | JSON |
 
 ### Add a client
@@ -64,12 +64,12 @@ The volume is in bytes and the expiry in Unix seconds. `0` means unlimited.
 curl -s -X POST -H "Token: $TOKEN" "$SUI/save" \
   --data-urlencode 'object=clients' \
   --data-urlencode 'action=new' \
-  --data-urlencode 'data={"enable":true,"name":"ali-7f3k","inbounds":[1,2],"volume":53687091200,"expiry":0,"config":{"vless":{"name":"ali-7f3k","uuid":"b831381d-6324-4d53-ad4f-8cda48b30811","flow":"xtls-rprx-vision"}}}'
+  --data-urlencode 'data={"enable":true,"name":"ali-7f3k","inbounds":[1,2],"links":[],"volume":53687091200,"expiry":0,"config":{"vless":{"name":"ali-7f3k","uuid":"b831381d-6324-4d53-ad4f-8cda48b30811","flow":"xtls-rprx-vision"}}}'
 ```
 
-`config` needs a part for each protocol the client uses.
+`links` is required, even when empty. `config` needs a part for each protocol the client uses.
 
-To edit, read the object first, change it, and send **the whole object** with `action=edit`.
+To edit, read the object first (a client with `?id=7`), change it, and send **the whole object** with `action=edit`.
 
 ### Delete
 
@@ -121,6 +121,8 @@ curl -s -X POST -H "Token: $TOKEN" "$SUI/save" \
 | `closeSessions` | `u=ali` | Disconnect a client |
 | `resetTraffic` | – | Reset **every** client's usage |
 | `linkConvert` | `link=vless://…` | Turn a link into an outbound |
+| `subConvert` | `link=https://…` | Read the outbounds of a subscription link |
+| `delChanges` | – | Delete the whole change log |
 | `importdb` | `db` (file) | **Replace** the database |
 
 ## Useful scripts

@@ -28,9 +28,9 @@ description: Web panel for managing sing-box
 | Outbounds | Ways out of the server |
 | Endpoints | WireGuard, WARP, Tailscale and similar |
 | Services | Side services such as DERP, Resolved and SSM API |
-| TLS Settings | Certificates and REALITY keys, shared between inbounds |
-| Basics | Log, default outbound and general core options |
-| Rules | Routing rules and rule-sets |
+| TLS Settings | Certificates, REALITY keys and certificate providers, shared between inbounds |
+| Basics | Log, NTP, Clash API and other core options |
+| Rules | Routing rules, rule-sets, default outbound and default DNS resolver |
 | DNS | DNS servers and rules |
 | Admins | Admin accounts, change log and API tokens |
 | Settings | Panel address and subscription |

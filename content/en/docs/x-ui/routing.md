@@ -34,11 +34,13 @@ Keep `direct` first, unless you want all unmatched traffic to go through the new
 | IPv4 Routing | Reach the chosen sites over IPv4 only |
 | WARP Routing | Send the chosen sites through WARP |
 
+Press **Save** after a change. **Xray Configs → Basics** also has **Family Protection**, a DNS that blocks adult and malware sites.
+
 Block at least **private addresses**. Otherwise users can reach your server's internal network. Whether to block Iranian sites is explained in [Routing for safety](../security/routing.md).
 
 ## Writing a rule
 
-Press **Add Rule** and fill in only the conditions you need. A rule matches when **all** its conditions match. Drag rules to change their order.
+Press **Add Rule** and fill in only the conditions you need. A rule matches when **all** its conditions match. Drag rules to change their order, then press **Save**.
 
 | Example | Condition | Outbound |
 | --- | --- | --- |
@@ -63,8 +65,8 @@ WARP gives the server a second, Cloudflare address. It helps with sites that ref
 ![WARP window](../img/x-ui-warp.png){ .shot width="300" }
 
 1. On the **Outbounds** page, choose **WARP** in the menu.
-2. Create an account and press **Add Outbound**. You can use WireGuard or MASQUE.
-3. Save and test the outbound.
+2. Press **Create** to make an account, choose WireGuard or MASQUE, and press **Add Outbound**.
+3. Test the outbound.
 4. Pick the sites in **Basic Routing → WARP Routing**.
 
 ## Balancers
@@ -90,4 +92,4 @@ Without this section Xray uses the server's DNS. Turn it on in **Xray Configs �
 
 ## The raw template
 
-**Xray Configs → Advanced** shows the JSON template. Use it only for options that have no form. Take a backup first. **Reset to Default** brings back the original template.
+**Xray Configs → Advanced** shows the JSON template. Use it only for options that have no form. Take a backup first. **Reset to Default**, on the **Basics** tab, brings back the original template.

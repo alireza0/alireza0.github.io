@@ -5,7 +5,7 @@ description: The x-ui API with working examples
 
 # API
 
-Everything you do in the panel is also possible through the API. The full reference for your version is on the **API Docs** page of the panel. The same reference is available as an OpenAPI file at `xui/API/openapi.json`.
+Inbounds, clients, outbounds, routing rules and server actions are also available through the API. Panel settings and the Xray template are not part of it. The full reference for your version is on the **API Docs** page of the panel. The same reference is available as an OpenAPI file at `xui/API/openapi.json`.
 
 ## Log in
 
@@ -53,7 +53,7 @@ All of them begin with `xui/API/`.
 | POST | `server/importDB` | Restore a database |
 | POST | `server/restartXrayService` | Restart Xray |
 
-`:clientId` depends on the protocol: the UUID for VLESS and VMess, the password for Trojan, and the email for Shadowsocks.
+`:clientId` depends on the protocol: the UUID for VLESS and VMess, the password for Trojan, the auth password for Hysteria, and the email for Shadowsocks, WireGuard and MASQUE.
 
 ## Add a client
 

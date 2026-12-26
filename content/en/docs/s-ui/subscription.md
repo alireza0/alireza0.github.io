@@ -131,6 +131,7 @@ rules:
 - `filter` puts servers in a group when their name matches.
 - **Disable Default Groups** leaves out `Proxy` and `Auto`. Every group named in the rules must then exist in your template.
 - With **Support 'all'**, the word `all` in a group's `proxies` means every server.
+- **Enable UDP by default** adds `udp: true` to the servers. Mihomo keeps UDP off without it.
 
 ## If it does not work
 
@@ -138,6 +139,6 @@ rules:
 | --- | --- |
 | `400` | Wrong name, or the client is disabled |
 | The list is empty | No inbound is chosen for the client |
-| Snell is missing in Clash | Clash cannot take per-user Snell keys. Use JSON |
+| Snell, Naive or ShadowTLS is missing in Clash | The Clash output leaves them out. Use JSON |
 | `rule-set not found` in the app | `rule_set` was written inside `route` |
 | Nothing opens | The subscription port is closed in the firewall |

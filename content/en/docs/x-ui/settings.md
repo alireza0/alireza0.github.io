@@ -20,7 +20,7 @@ Press **Save** and then **Restart Panel** after a change. Until the restart, the
 | Pagination Size | `0` | Rows per page. `0` turns paging off |
 | Remark Model | `-ieo` | Which parts appear in a config's name: inbound, email, other |
 | Expiration / Traffic notification | `0` | Marks clients that are close to the limit |
-| Time Zone | `Asia/Tehran` | Affects the resets, the reports and the expiry dates |
+| Time Zone | `Asia/Tehran` | The time zone of scheduled resets and reports |
 | Periodic Traffic Reset | empty | Resets every client on a schedule: `@monthly` or a cron expression |
 | Block IPs after Client Removal | off | Cuts connected users off at once when they are removed or run out |
 | Outbound Test URL | Google 204 | The page used for testing outbounds |

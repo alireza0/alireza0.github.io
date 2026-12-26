@@ -24,7 +24,7 @@ A new address, port, path or certificate takes effect after a restart: save, the
 | Reset All Traffic | empty | Cron expression. `0 0 1 * *` is the first day of each month |
 | Changes Log | on | Records what admins change |
 | Changes Maximum Age | `0` | Days to keep the log. `0` keeps everything |
-| Timezone Location | `Asia/Tehran` | Affects the resets and the displayed times |
+| Timezone Location | `Asia/Tehran` | Affects the scheduled resets. Ignored on Windows |
 
 !!! danger "Traffic Maximum Age"
     `0` does not mean unlimited. It stops recording **and deletes all existing chart data**.
@@ -37,8 +37,8 @@ On the **Admins** page you change the login, read the change log and create [API
 
 ## Basics
 
-The core's general options: log level, default outbound, default DNS, NTP and the Clash API. Do not open the Clash API to the internet. If you need it, listen on `127.0.0.1` and set a secret.
+The core's general options: log level, NTP and the Clash API. The default outbound and the default DNS resolver are on the [Rules](routing.md) page. Do not open the Clash API to the internet. If you need it, listen on `127.0.0.1` and set a secret.
 
 ## Maintenance
 
-**Maintenance** stops the core and keeps it stopped, for example while you move to another server. Without it, the panel starts a stopped core again after a few seconds. Users cannot connect until you turn it off.
+**Stop Core** on the Settings page starts maintenance mode: it stops the core and keeps it stopped, for example while you move to another server. Without it, the panel starts a stopped core again after a few seconds. Users cannot connect until you press **Start Core**.

@@ -5,15 +5,15 @@ description: Install, upgrade and remove x-ui
 
 # Installing x-ui
 
-You need a Linux server and root access. The supported architectures are amd64, arm64, armv7 and 386. [Prepare the server](../general/server.md) first.
+You need a Linux server and root access. The supported architectures are amd64, arm64, armv7, armv6, armv5, 386 and s390x. [Prepare the server](../general/server.md) first.
 
 ## Quick install
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh)
 ```
 
-The script asks whether you want to choose the port and login yourself. Whatever you leave out gets a random value, including the username, password and path. To see them again:
+On a new install the script asks only whether you want to choose the port yourself. The username, password and path get random values, and so does the port if you do not choose one. To see them again:
 
 ```bash
 x-ui settings
@@ -29,7 +29,7 @@ Useful for automation. Any variable you leave out gets a random value.
 ```bash
 XUI_NONINTERACTIVE=1 XUI_USERNAME=me XUI_PASSWORD='a-long-password' \
 XUI_PANEL_PORT=20530 XUI_WEB_BASE_PATH=abc123 \
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh)
 ```
 
 These values apply only while the panel still has the default `admin` login. They do not change an existing setup.
@@ -61,13 +61,15 @@ services:
 docker compose up -d
 ```
 
+The same image is also published as `ghcr.io/alireza0/x-ui`.
+
 - The panel opens on port `54321` with `admin` / `admin`. **Change both the login and the path right away.**
 - `network_mode: host` lets every new inbound work without mapping its port.
 - `NET_ADMIN` is needed for the IP limit.
 
 ## Windows
 
-Download the Windows file from the [releases page](https://github.com/alireza0/x-ui/releases) and run it. The panel opens at `http://localhost:54321` with `admin` / `admin`. The management script and the IP limit work only on Linux.
+Download `x-ui-windows-amd64.zip` from the [releases page](https://github.com/alireza0/x-ui/releases), unzip it and run `xui-release.exe`. The panel opens at `http://localhost:54321` with `admin` / `admin`. The management script and the IP limit work only on Linux.
 
 ## Upgrade
 
@@ -97,6 +99,8 @@ The upgrade keeps your settings and users.
 ```bash
 VERSION=1.8.0 && bash <(curl -Ls "https://raw.githubusercontent.com/alireza0/x-ui/$VERSION/install.sh") $VERSION
 ```
+
+Some version names start with `v`, such as `v1.15.0`. Write the name exactly as it appears on the [releases page](https://github.com/alireza0/x-ui/releases).
 
 A newer database may not work with an older version. Restore a backup that was made with that version.
 

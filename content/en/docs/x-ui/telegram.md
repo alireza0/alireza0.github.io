@@ -25,10 +25,11 @@ If the server cannot reach Telegram, fill in **Bot Proxy**, for example `socks5:
 | --- | --- |
 | Notify Only | The bot sends reports but answers nobody |
 | Notification Time | Report schedule: `@daily`, `@every 8h` or a cron expression |
-| Database Backup | Attaches the database to each report |
+| Database Backup | Attaches the database and Xray's `config.json` to each report |
 | Login Notification | Reports each login attempt, with its IP and time |
 | CPU Load Notification | Warns when the load passes this percentage |
 | Expiration / Traffic notification | Warns when a client is close to the limit. In **General** |
+| Telegram Bot Language | The language of the bot's messages |
 
 !!! tip
     If you do not use the commands, turn on **Notify Only**. A reply to a stranger reveals that the server runs a panel.
@@ -47,4 +48,6 @@ If the server cannot reach Telegram, fill in **Bot Proxy**, for example `socks5:
 | `/inbound REMARK` | Admin | An inbound with its clients |
 | `/usage UUID` or `/usage PASSWORD` | User | Their own usage |
 
-If you put a user's Telegram ID in the client's form, the user can see the usage without typing the key.
+The admin's menu also has buttons for system usage, a backup, the inbounds, clients that are running out, and online clients.
+
+If you put a user's Telegram ID or username in the client's **Telegram ID** field, the **Get Usage** button shows the usage without typing the key. The user's Telegram account needs a username for this.

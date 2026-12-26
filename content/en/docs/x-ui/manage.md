@@ -41,6 +41,8 @@ x-ui log            # logs
 x-ui enable         # start with the system
 x-ui disable        # do not start with the system
 x-ui update         # upgrade
+x-ui install        # install
+x-ui uninstall      # remove
 ```
 
 ## The program's own options

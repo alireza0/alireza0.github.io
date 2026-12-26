@@ -5,7 +5,7 @@ description: API پنل x-ui با نمونه‌های آماده
 
 # API
 
-هر کاری که در پنل می‌کنید با API هم ممکن است. مرجع کامل نسخهٔ شما در صفحهٔ **مستندات API** پنل است. همان مرجع به‌صورت فایل OpenAPI در `xui/API/openapi.json` هم هست.
+ورودی‌ها، کاربران، خروجی‌ها، قوانین مسیریابی و کارهای سرور از راه API هم در دسترس‌اند. تنظیمات پنل و الگوی Xray جزو آن نیستند. مرجع کامل نسخهٔ شما در صفحهٔ **مستندات API** پنل است. همان مرجع به‌صورت فایل OpenAPI در `xui/API/openapi.json` هم هست.
 
 ## ورود
 
@@ -53,7 +53,7 @@ curl -b cookies.txt "$BASE/xui/API/inbounds/"
 | POST | `server/importDB` | بازیابی دیتابیس |
 | POST | `server/restartXrayService` | ری‌استارت Xray |
 
-`:clientId` به پروتکل بستگی دارد: در VLESS و VMess شناسهٔ UUID، در Trojan رمز و در Shadowsocks ایمیل.
+`:clientId` به پروتکل بستگی دارد: در VLESS و VMess شناسهٔ UUID، در Trojan رمز، در Hysteria رمز احراز و در Shadowsocks، WireGuard و MASQUE ایمیل.
 
 ## افزودن کاربر
 

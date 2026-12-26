@@ -41,6 +41,8 @@ x-ui log            # گزارش‌ها
 x-ui enable         # اجرا با روشن شدن سیستم
 x-ui disable        # عدم اجرای خودکار
 x-ui update         # ارتقا
+x-ui install        # نصب
+x-ui uninstall      # حذف
 ```
 
 ## گزینه‌های خود برنامه { #the-programs-own-options }

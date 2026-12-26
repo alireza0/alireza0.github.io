@@ -5,15 +5,15 @@ description: نصب، ارتقا و حذف x-ui
 
 # نصب x-ui
 
-یک سرور لینوکس با دسترسی root لازم دارید. معماری‌های amd64، arm64، armv7 و 386 پشتیبانی می‌شوند. اول [سرور را آماده کنید](../general/server.md).
+یک سرور لینوکس با دسترسی root لازم دارید. معماری‌های amd64، arm64، armv7، armv6، armv5، 386 و s390x پشتیبانی می‌شوند. اول [سرور را آماده کنید](../general/server.md).
 
 ## نصب سریع
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh)
 ```
 
-اسکریپت می‌پرسد که آیا می‌خواهید پورت و اطلاعات ورود را خودتان انتخاب کنید. هر چه وارد نکنید تصادفی ساخته می‌شود، از جمله نام کاربری، رمز و مسیر. برای دیدن دوبارهٔ آن‌ها:
+در نصب تازه، اسکریپت فقط می‌پرسد که آیا می‌خواهید پورت را خودتان انتخاب کنید. نام کاربری، رمز و مسیر تصادفی ساخته می‌شوند و اگر پورتی انتخاب نکنید، پورت هم تصادفی است. برای دیدن دوبارهٔ آن‌ها:
 
 ```bash
 x-ui settings
@@ -29,7 +29,7 @@ x-ui settings
 ```bash
 XUI_NONINTERACTIVE=1 XUI_USERNAME=me XUI_PASSWORD='a-long-password' \
 XUI_PANEL_PORT=20530 XUI_WEB_BASE_PATH=abc123 \
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/x-ui/main/install.sh)
 ```
 
 این مقدارها فقط وقتی اعمال می‌شوند که ورود پنل هنوز `admin` پیش‌فرض باشد. تنظیمات پنل موجود عوض نمی‌شود.
@@ -61,13 +61,15 @@ services:
 docker compose up -d
 ```
 
+همین ایمیج با نام `ghcr.io/alireza0/x-ui` هم منتشر می‌شود.
+
 - پنل روی پورت `54321` با `admin` / `admin` باز می‌شود. **همان لحظه رمز و مسیر را عوض کنید.**
 - با `network_mode: host` هر ورودی تازه بدون تعریف پورت کار می‌کند.
 - `NET_ADMIN` برای محدودیت IP لازم است.
 
 ## ویندوز
 
-فایل ویندوز را از [صفحهٔ نسخه‌ها](https://github.com/alireza0/x-ui/releases) بگیرید و اجرا کنید. پنل در `http://localhost:54321` با `admin` / `admin` باز می‌شود. اسکریپت مدیریت و محدودیت IP فقط در لینوکس کار می‌کنند.
+فایل `x-ui-windows-amd64.zip` را از [صفحهٔ نسخه‌ها](https://github.com/alireza0/x-ui/releases) بگیرید، از حالت فشرده خارج کنید و `xui-release.exe` را اجرا کنید. پنل در `http://localhost:54321` با `admin` / `admin` باز می‌شود. اسکریپت مدیریت و محدودیت IP فقط در لینوکس کار می‌کنند.
 
 ## ارتقا
 
@@ -97,6 +99,8 @@ docker compose up -d
 ```bash
 VERSION=1.8.0 && bash <(curl -Ls "https://raw.githubusercontent.com/alireza0/x-ui/$VERSION/install.sh") $VERSION
 ```
+
+نام بعضی نسخه‌ها با `v` شروع می‌شود، مثل `v1.15.0`. نام را دقیقاً همان‌طور بنویسید که در [صفحهٔ نسخه‌ها](https://github.com/alireza0/x-ui/releases) آمده است.
 
 دیتابیس جدیدتر ممکن است با نسخهٔ قدیمی کار نکند. پشتیبانی را بازیابی کنید که با همان نسخه گرفته شده باشد.
 

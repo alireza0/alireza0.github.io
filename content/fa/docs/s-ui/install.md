@@ -10,22 +10,21 @@ description: نصب، ارتقا و حذف s-ui
 | سیستم | معماری |
 | --- | --- |
 | لینوکس | amd64، arm64، armv7، armv6، armv5، 386، s390x |
-| ویندوز | amd64، arm64، 386 |
-| مک | amd64، arm64 (آزمایشی) |
+| ویندوز | amd64، arm64 |
 
 ## لینوکس
 
 ```bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 ```
 
 برای تغییر زبان نصب، متغیر `SUI_LANG` را یکی از `en`، `fa`، `ru`، `vi`، `zhcn` یا `zhtw` بگذارید:
 
 ```bash
-SUI_LANG=fa bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+SUI_LANG=fa bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 ```
 
-اسکریپت می‌پرسد که آیا می‌خواهید تنظیمات را تغییر دهید. اگر روی سرور تازه جواب منفی بدهید، نام کاربری و رمز تصادفی می‌سازد. برای دیدن دوبارهٔ اطلاعات ورود و آدرس:
+اسکریپت می‌پرسد که آیا می‌خواهید تنظیمات را تغییر دهید. اگر روی سرور تازه جواب منفی بدهید، نام کاربری و رمز تصادفی می‌سازد. اگر جواب مثبت بدهید ولی اطلاعات ورود مدیر را عوض نکنید، روی سرور تازه همان `admin` / `admin` می‌ماند؛ فوراً عوضش کنید. رمز به‌صورت هش ذخیره می‌شود، پس آن را یادداشت کنید. برای دیدن دوبارهٔ نام کاربری و آدرس:
 
 ```bash
 /usr/local/s-ui/sui admin -show
@@ -44,11 +43,11 @@ SUI_LANG=fa bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/mast
 
 ## آلپاین
 
-آلپاین `bash` ندارد، پس اول آن را نصب کنید. اسکریپت سرویس OpenRC می‌سازد.
+آلپاین `bash` و `curl` ندارد، پس اول آن‌ها را نصب کنید. اسکریپت سرویس OpenRC می‌سازد.
 
 ```bash
-apk add bash
-bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/master/install.sh)
+apk add bash curl
+bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/main/install.sh)
 rc-service s-ui status
 ```
 
@@ -110,7 +109,7 @@ docker compose up -d
 ## نصب یک نسخهٔ مشخص
 
 ```bash
-VERSION=v1.5.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/$VERSION/install.sh) $VERSION
+VERSION=v1.7.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-ui/$VERSION/install.sh) $VERSION
 ```
 
 ## فایل‌ها
@@ -121,6 +120,7 @@ VERSION=v1.5.0 && bash <(curl -Ls https://raw.githubusercontent.com/alireza0/s-u
 | `/usr/local/s-ui/sui` | برنامه. sing-box داخل آن است |
 | `/usr/bin/s-ui` | اسکریپت مدیریت |
 | `/root/cert/` و `/root/cert-CF/` | گواهی‌هایی که اسکریپت گرفته است |
+| `/etc/sing-box/self.crt` و `self.key` | گواهی خودامضایی که اسکریپت ساخته است |
 
 ## حذف
 

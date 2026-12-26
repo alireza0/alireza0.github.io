@@ -25,7 +25,7 @@ On **TLS Settings** you create a certificate or a REALITY key once, and use it i
 3. Under **Use Path**, enter the certificate's paths, for example `/root/cert/example.com/fullchain.pem` and `privkey.pem`.
 4. Save.
 
-If the panel should get the certificate itself, use the **ACME** options. Ports `80` or `443` must be free for that, or you can use the DNS challenge.
+If the server should get the certificate itself, add an ACME **Certificate Provider** on the **TLS Settings** page and select it in the TLS object. Ports `80` or `443` must be free for that, or you can use the DNS challenge.
 
 !!! warning
     Do not turn on **Allow Insecure** on the client's side for a public server. Anyone on the way can then pretend to be your server.

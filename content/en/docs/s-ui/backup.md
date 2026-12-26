@@ -31,6 +31,8 @@ The file contains all users' keys. Certificates are not in it, so copy `/root/ce
 4. The panel restarts with the backup's address and login. Sign in with those.
 5. Change the domain's DNS record to the new IP.
 
+If a certificate from the backup cannot be loaded on the new server, the panel turns HTTPS off for that service and tells you. Set the new paths in **Settings**.
+
 Restore only your own backups. After a restore, set the `config_path` of a DERP service again.
 
 ## The panel does not open

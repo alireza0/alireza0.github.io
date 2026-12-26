@@ -60,9 +60,9 @@ For XHTTP, leave **mode** on `auto`. If a CDN breaks the connection, try `packet
 | Field | Meaning |
 | --- | --- |
 | Email | The client's unique name in the panel. It does not have to be a real address |
-| ID / Password | The key for the connection |
-| Subscription | The subscription ID. Clients with the same ID appear in one [subscription](subscription.md) |
-| Telegram ChatID | Lets the user ask the [bot](telegram.md) about their usage |
+| ID / Password / Auth Password | The key for the connection. The name depends on the protocol |
+| Subscription | The subscription ID. Clients with the same ID appear in one [subscription](subscription.md). Shown when the subscription service is on |
+| Telegram ID | The user's numeric ID or username. Lets them ask the [bot](telegram.md) about their usage. Shown when the bot is on |
 | Total Traffic | Limit in GB. `0` means unlimited |
 | IP Limit | Number of IPs at the same time. `0` means unlimited |
 | Expiration | Leave it empty for no expiry |
@@ -82,7 +82,7 @@ To create many clients at once, choose **Add Bulk** in the inbound's menu.
 
 ## Useful actions
 
-- **Clone** copies an inbound with new keys and no clients.
+- **Clone** copies an inbound to a random port. The transport and security settings, including the REALITY keys, stay the same. The protocol settings and clients start fresh.
 - **Export Inbound** and **Import an Inbound** move one inbound to another server.
 - **Reset Clients Traffic** and **Delete Depleted Clients** are in the inbound's menu.
 - Search looks through all inbounds and clients.

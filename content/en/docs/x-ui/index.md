@@ -17,6 +17,7 @@ description: Web panel for managing Xray-core
 - **Clients:** traffic limit, expiry date, start on first use, automatic renewal and an IP limit
 - **Routing:** outbounds, rules, balancers, DNS, WARP and scheduled geodata updates
 - **Tools:** subscription, Telegram bot, API, backup and restore
+- **Languages:** English, Persian, Russian, Vietnamese and Chinese
 
 ## Pages in the panel
 
