@@ -1,1 +1,465 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>/fa/sitemap.xml</loc><lastmod>2023-09-20T02:15:36+03:30</lastmod></sitemap><sitemap><loc>/en/sitemap.xml</loc><lastmod>2023-09-11T15:42:50+02:00</lastmod></sitemap></sitemapindex>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://alireza0.github.io/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/about/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/about/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/about/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/general/clients/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/clients/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/general/faq/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/faq/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/general/protocols/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/protocols/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/general/server/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/server/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/s-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/chains/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/chains/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/fallback/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/fallback/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/firewall/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/firewall/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/https/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/https/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/reverse/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/reverse/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/security/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/docs/x-ui/telegram/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/telegram/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/about/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/about/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/about/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/general/clients/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/clients/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/clients/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/general/faq/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/faq/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/faq/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/general/protocols/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/protocols/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/general/server/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/general/server/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/general/server/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/s-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/s-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/s-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/chains/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/chains/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/chains/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/fallback/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/fallback/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/fallback/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/firewall/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/firewall/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/firewall/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/https/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/https/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/https/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/reverse/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/reverse/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/reverse/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/security/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/security/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/security/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/api/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/api/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/api/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/backup/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/backup/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/backup/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/inbounds/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/inbounds/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/inbounds/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/install/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/install/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/install/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/manage/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/manage/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/manage/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/routing/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/routing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/routing/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/settings/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/settings/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/settings/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/subscription/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/subscription/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/subscription/"/>
+    </url>
+    <url>
+        <loc>https://alireza0.github.io/fa/docs/x-ui/telegram/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fa" href="https://alireza0.github.io/fa/docs/x-ui/telegram/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alireza0.github.io/docs/x-ui/telegram/"/>
+    </url>
+</urlset>
