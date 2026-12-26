@@ -1,0 +1,199 @@
+site_name: Alireza0 Docs
+site_url: https://alireza0.github.io/
+site_description: Documentation of the x-ui and s-ui panels
+site_author: Alireza Ahmadi
+copyright: Copyright &copy; 2023 – 2026 Alireza Ahmadi
+repo_url: https://github.com/alireza0/alireza0.github.io
+repo_name: alireza0/alireza0.github.io
+edit_uri: edit/main/content/
+
+docs_dir: content
+site_dir: site
+use_directory_urls: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+theme:
+  name: material
+  custom_dir: overrides
+  font: false
+  logo: assets/img/logo.svg
+  favicon: assets/img/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+    edit: material/pencil-outline
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - content.tabs.link
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/white-balance-sunny
+        name: Light mode
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/alireza0
+      name: GitHub
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      slugify: !!python/object/apply:pymdownx.slugs.slugify
+        kwds:
+          case: lower
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+hooks:
+  - overrides/search_by_language.py
+
+plugins:
+  - search:
+      # Split on spaces and punctuation, including Persian marks and the ZWNJ
+      separator: '[\s\u200c\u200b\-_,،؛؟:=\[\]()«»"`/]+|\.(?!\d)'
+  - i18n:
+      docs_structure: folder
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: fa
+          name: فارسی
+          build: true
+          site_name: مستندات Alireza0
+          site_description: مستندات پنل‌های x-ui و s-ui
+          theme:
+            palette:
+              - media: "(prefers-color-scheme: light)"
+                scheme: default
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/weather-night
+                  name: حالت تاریک
+              - media: "(prefers-color-scheme: dark)"
+                scheme: slate
+                primary: custom
+                accent: custom
+                toggle:
+                  icon: material/white-balance-sunny
+                  name: حالت روشن
+          nav_translations:
+            Home: خانه
+            Getting started: شروع
+            General: اطلاعات کلی
+            Which panel?: کدام پنل؟
+            Choosing a protocol: انتخاب پروتکل
+            Preparing the server: آماده‌سازی سرور
+            Client apps: نرم‌افزارهای کاربر
+            FAQ: پرسش‌های متداول
+            Overview: معرفی
+            Installation: نصب
+            Command line: مدیریت از خط فرمان
+            Inbounds and clients: ورودی‌ها و کاربران
+            Outbounds and routing: خروجی‌ها و مسیریابی
+            Subscription: سابسکریپشن
+            Telegram bot: ربات تلگرام
+            Settings: تنظیمات
+            API: API
+            Backup and troubleshooting: پشتیبان‌گیری و رفع اشکال
+            Security: امنیت
+            Security notes: نکات امنیتی
+            Connecting to the panel: اتصال به پنل
+            Firewall: فایروال
+            Fallback: فالبک
+            Proxy chains: زنجیره پراکسی‌ها
+            Reverse tunnel: تانل معکوس
+            Routing for safety: مسیریابی امن
+            About: درباره
+
+nav:
+  - Home: index.md
+  - x-ui:
+      - docs/x-ui/index.md
+      - Installation: docs/x-ui/install.md
+      - Command line: docs/x-ui/manage.md
+      - Inbounds and clients: docs/x-ui/inbounds.md
+      - Outbounds and routing: docs/x-ui/routing.md
+      - Subscription: docs/x-ui/subscription.md
+      - Telegram bot: docs/x-ui/telegram.md
+      - Settings: docs/x-ui/settings.md
+      - API: docs/x-ui/api.md
+      - Backup and troubleshooting: docs/x-ui/backup.md
+  - s-ui:
+      - docs/s-ui/index.md
+      - Installation: docs/s-ui/install.md
+      - Command line: docs/s-ui/manage.md
+      - Inbounds and clients: docs/s-ui/inbounds.md
+      - Outbounds and routing: docs/s-ui/routing.md
+      - Subscription: docs/s-ui/subscription.md
+      - Settings: docs/s-ui/settings.md
+      - API: docs/s-ui/api.md
+      - Backup and troubleshooting: docs/s-ui/backup.md
+  - General:
+      - Which panel?: docs/index.md
+      - Choosing a protocol: docs/general/protocols.md
+      - Preparing the server: docs/general/server.md
+      - Client apps: docs/general/clients.md
+      - FAQ: docs/general/faq.md
+  - Security:
+      - docs/security/index.md
+      - Connecting to the panel: docs/security/https.md
+      - Firewall: docs/security/firewall.md
+      - Fallback: docs/security/fallback.md
+      - Proxy chains: docs/security/chains.md
+      - Reverse tunnel: docs/security/reverse.md
+      - Routing for safety: docs/security/routing.md
+  - About: about/index.md
