@@ -1,0 +1,6 @@
+{% extends "main.html" %}
+{#- Landing page: no sidebars, wide content -#}
+{% block styles %}
+  {{ super() }}
+  <style>.md-sidebar{display:none!important}.md-content{padding-inline:.8rem}.md-content__inner{max-width:52rem;margin-inline:auto!important}</style>
+{% endblock %}
